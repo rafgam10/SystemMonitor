@@ -1,0 +1,68 @@
+name: Relatar problema
+description: Informe um problema na documentação, na configuração ou em uma futura implementação.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        O projeto ainda não possui aplicação executável.
+        Descreva apenas o comportamento observado, sem pressupor recursos implementados.
+
+        Para vulnerabilidades, consulte a
+        [política de segurança](https://github.com/rafgam10/SystemMonitor/blob/main/SECURITY.md).
+        Não publique detalhes de segurança neste formulário.
+  - type: checkboxes
+    id: verificacoes
+    attributes:
+      label: Antes de abrir a issue
+      options:
+        - label: Pesquisei nas issues existentes e não encontrei um relato equivalente.
+          required: true
+        - label: Este relato não contém segredos, dados pessoais ou detalhes de vulnerabilidades.
+          required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área afetada
+      options:
+        - Documentação
+        - Configuração do GitHub ou CI
+        - Aplicação, quando houver implementação
+        - Outro
+    validations:
+      required: true
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu?
+      description: Descreva o problema e seu impacto.
+    validations:
+      required: true
+  - type: textarea
+    id: reproducao
+    attributes:
+      label: Como reproduzir
+      description: Informe os passos, o arquivo afetado ou o link da execução da CI.
+      placeholder: |
+        1. Acesse...
+        2. Faça...
+        3. Observe...
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Resultado esperado
+      description: Explique qual seria o comportamento correto.
+    validations:
+      required: true
+  - type: textarea
+    id: ambiente
+    attributes:
+      label: Ambiente
+      description: Quando aplicável, informe distribuição Linux, versões das ferramentas e commit afetado.
+  - type: textarea
+    id: evidencias
+    attributes:
+      label: Logs ou capturas
+      description: Remova credenciais, informações pessoais e caminhos privados antes de enviar.

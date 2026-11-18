@@ -1,0 +1,41 @@
+name: Propor melhoria
+description: Sugira uma melhoria para o projeto, sua documentação ou suas automações.
+title: "[Proposta]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Consulte o estado atual e as funcionalidades planejadas no
+        [README](https://github.com/rafgam10/SystemMonitor/blob/main/README.md).
+        Uma proposta não significa que a funcionalidade já existe ou que sua implementação foi aprovada.
+  - type: checkboxes
+    id: verificacoes
+    attributes:
+      label: Antes de enviar
+      options:
+        - label: Consultei o README e pesquisei propostas semelhantes nas issues.
+          required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qual problema você quer resolver?
+      description: Explique a necessidade e quem se beneficiaria da mudança.
+    validations:
+      required: true
+  - type: textarea
+    id: solucao
+    attributes:
+      label: Solução sugerida
+      description: Descreva o comportamento desejado e o escopo da proposta.
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas
+      description: Informe outras soluções ou formas de resolver o problema, se houver.
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto adicional
+      description: Inclua exemplos, referências ou restrições relevantes, sem dados sensíveis.
