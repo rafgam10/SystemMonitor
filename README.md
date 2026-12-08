@@ -3,162 +3,341 @@
 [![CI](https://github.com/rafgam10/SystemMonitor/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rafgam10/SystemMonitor/actions/workflows/ci.yml)
 [![Licença MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-Monitor de **CPU, memória, disco e rede no Linux**, com interface Dracula, alertas,
-histórico em SQLite e relatórios CSV/HTML.
+Monitore **CPU, memória RAM, disco e rede no terminal Linux**, com tema Dracula,
+alertas de consumo elevado, histórico local e relatórios CSV/HTML.
 
-## Sobre
+O projeto está em desenvolvimento inicial e ainda não possui versões publicadas.
+A instalação é feita a partir deste repositório.
 
-O SystemMonitor facilita a consulta de uso dos recursos do sistema, ajudando a identificar
-consumo elevado e acompanhar o comportamento do Linux.
+![Interface Dracula do SystemMonitor com os painéis Status, Alertas e Histórico](docs/images/systemmonitor.png)
 
-## Estado atual
+*Prévia gerada com os componentes da aplicação e dados demonstrativos, sem informações de uma máquina real.*
 
-**Em desenvolvimento inicial.**
+## O que você pode fazer
 
-O monitor possui coleta compartilhada, interface Rich com a paleta Dracula, alertas configuráveis,
-histórico persistente e relatórios por período. O banco utiliza SQLAlchemy, SQLite e Alembic.
-Não há versões publicadas.
+- Acompanhar CPU e RAM em tempo real.
+- Consultar o percentual de espaço ocupado no disco.
+- Ver as taxas de recebimento e envio da rede.
+- Receber avisos visuais quando CPU, RAM ou disco ultrapassarem os limites configurados.
+- Consultar o histórico salvo entre diferentes execuções.
+- Exportar estatísticas e eventos em CSV ou HTML.
 
-As dependências estão em `requirements.txt`, e a suíte cobre coletores, interface, alertas,
-persistência, migrações e exportações.
+**A coleta acontece somente enquanto o monitor está aberto.**
+Os comandos de histórico e relatório consultam os dados já salvos, sem iniciar uma coleta em segundo plano.
 
-## Funcionalidades
+## Requisitos
 
-- [x] Exibir CPU, RAM e espaço ocupado no disco.
-- [x] Exibir recebimento e envio da rede em bytes por segundo.
-- [x] Aplicar a paleta Dracula e adaptar o painel ao tamanho do terminal.
-- [x] Confirmar alertas de aviso e críticos, com registro de recuperação.
-- [x] Salvar histórico a cada 5 segundos, sem exclusão automática.
-- [x] Consultar o histórico e exportar relatórios CSV/HTML por período.
-- [x] Validar o monitor com testes automatizados.
-- [ ] Listar processos em execução e seu consumo de recursos.
+- Linux, plataforma-alvo do projeto.
+- Python **3.13**, versão usada no desenvolvimento e nos testes.
+- Suporte a `venv` e `pip` para essa versão do Python.
+- Git para baixar e atualizar o repositório.
+- Terminal com pelo menos **40 colunas × 12 linhas**; recomenda-se 80 × 24 ou maior.
 
-## Como obter o projeto
+Não é necessário executar o monitor com `sudo`, instalar um servidor de banco ou configurar o tema do terminal.
+A interface aplica sua própria paleta Dracula; cores de 24 bits oferecem maior fidelidade.
 
-Para baixar o repositório, é necessário ter o Git instalado:
+## Instalação
+
+### 1. Baixar o projeto
 
 ```bash
 git clone https://github.com/rafgam10/SystemMonitor.git
 cd SystemMonitor
 ```
 
-## Executar
+### 2. Criar o ambiente virtual e instalar as dependências
 
-O Linux é a plataforma-alvo. Utilize Python 3.13 e um ambiente com as dependências de
-`requirements.txt` instaladas. Na raiz do projeto, prepare ou atualize o banco:
+```bash
+python3.13 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+Se `python3.13` ou o módulo `venv` não estiverem disponíveis, instale-os pelo método adequado à sua distribuição.
+Não use `sudo pip install`: as dependências devem ficar na `.venv` do projeto.
+
+### 3. Preparar o banco e abrir o monitor
 
 ```bash
 python -m alembic upgrade head
 python run.py
 ```
 
-O banco padrão é `data/systemmonitor.db`. A migração `0002` preserva as métricas antigas e acrescenta
-disco, rede e eventos de alerta. Faça backup antes de migrar um banco importante.
-O monitor não aplica migrações automaticamente. Encerre com `Ctrl+C`.
+O primeiro comando cria ou atualiza a estrutura do banco SQLite em `data/systemmonitor.db`.
+O monitor **não aplica migrações automaticamente**.
+Se já houver dados importantes, faça backup antes de atualizar o banco.
 
-Os limites iniciais são aviso em **80%** e crítico em **90%**, confirmados por **5 segundos**.
-A recuperação usa uma margem de 5 pontos percentuais para evitar oscilações.
+Para encerrar, pressione **Ctrl+C**. Para sair do ambiente virtual depois, execute `deactivate`.
 
-Para consultar os dados salvos e gerar relatórios:
+Nos próximos usos, entre na pasta do projeto, ative a `.venv` e execute `python run.py`.
+Os exemplos abaixo pressupõem que você está nessa pasta com o ambiente ativado.
+
+## Usar no dia a dia
+
+| Ação | Comando |
+| --- | --- |
+| Abrir o monitor | `python run.py` |
+| Consultar as últimas 20 amostras | `python run.py historico --limite 20` |
+| Gerar relatório para planilhas | `python run.py relatorio --formato csv` |
+| Gerar relatório para o navegador | `python run.py relatorio --formato html` |
+| Ver os comandos disponíveis | `python run.py --help` |
+| Ver as opções do monitor | `python run.py monitor --help` |
+
+`python run.py monitor` é equivalente a `python run.py`.
+
+### Entender o painel
+
+A interface organiza os dados em **Status**, **Alertas** e **Histórico**, adaptando as regiões ao tamanho do terminal.
+
+| Componente | Cor normal | O que representa |
+| --- | --- | --- |
+| CPU | Roxo | Utilização global do processador. |
+| RAM | Verde | Utilização da memória física calculada pelo psutil. |
+| Disco | Laranja | Espaço ocupado no sistema de arquivos `/`. |
+| Rede | Ciano | Dados recebidos e enviados por segundo na interface selecionada. |
+
+Na rede, **↓ verde** indica recebimento e **↑ vermelho** indica envio.
+As unidades `KiB/s` e `MiB/s` são baseadas em 1024 e representam bytes, não bits.
+A primeira leitura pode aparecer como `—` até existir uma segunda amostra para calcular a taxa.
+
+### Escolher a interface de rede
+
+Por padrão, o programa prefere a interface da rota IPv4 padrão ativa.
+O nome escolhido aparece ao lado de NETWORK.
+Para selecionar outra interface, substitua `wlo1` pelo nome usado no seu computador:
+
+```bash
+python run.py monitor --interface wlo1
+```
+
+O monitor mede uma interface por vez, sem somar interfaces físicas, Docker e VPN.
+Se a interface informada estiver indisponível, ela não é substituída silenciosamente.
+
+## Configurar alertas
+
+Os limites iniciais são iguais para CPU, RAM e disco:
+
+| Estado | Condição | Cor |
+| --- | --- | --- |
+| Aviso | Uso maior ou igual a 80% durante 5 segundos | Amarelo |
+| Crítico | Uso maior ou igual a 90% durante 5 segundos | Vermelho |
+
+Picos mais curtos não geram eventos. O programa registra mudanças de estado e recuperações,
+sem repetir um alerta a cada atualização da tela.
+
+A recuperação também exige 5 segundos e utiliza uma margem de 5 pontos percentuais:
+um crítico pode cair para aviso abaixo de 85%, e o estado normal retorna abaixo de 75%.
+Isso evita oscilações ao redor dos limites.
+
+Exemplo com limites personalizados:
+
+```bash
+python run.py monitor \
+  --aviso-cpu 85 --critico-cpu 95 \
+  --aviso-ram 80 --critico-ram 90 \
+  --aviso-disco 85 --critico-disco 95 \
+  --confirmacao 5 \
+  --margem-recuperacao 5
+```
+
+Os valores devem respeitar `0 <= margem < aviso < crítico <= 100`.
+A confirmação aceita zero para mudanças imediatas.
+Não há alerta percentual da rede, pois ela é exibida como taxa de transferência.
+
+## Consultar o histórico
+
+Por padrão, uma amostra é salva imediatamente e as seguintes são gravadas a cada **5 segundos**.
+A atualização visual é independente desse intervalo.
 
 ```bash
 python run.py historico --limite 20
-python run.py relatorio --formato csv
-python run.py relatorio --formato html
-python run.py --help
 ```
 
-Os relatórios são salvos em `reports/`, sem sobrescrever arquivos existentes.
-Veja o [guia do monitor](docs/monitor.md) para filtros por período, limites por componente,
-seleção de interface e comportamento dos alertas.
+Os registros aparecem do mais recente para o mais antigo.
+O limite de consulta pode variar entre 1 e 1000.
 
-## Documentação
+Para filtrar um período, ajuste as datas do exemplo:
 
-- [Uso do monitor](docs/monitor.md): interface, alertas, histórico, relatórios e configuração.
-- [Banco de dados e migrações](docs/database.md): configuração e uso da persistência.
-- [Guia completo do Rich](docs/rich.md): recursos da biblioteca, exemplos independentes com imagens,
-  boas práticas, testes e exportação. Os exemplos são fictícios e não representam
-  funcionalidades implementadas do monitor.
-- [Guia completo do psutil](docs/psutil.md): CPU, memória, discos, rede, sensores e processos,
-  com exemplos independentes, imagens, tratamento de erros e testes.
-- [Guias da biblioteca padrão do Python](docs/stdlib.md): `os`, `platform`, `subprocess`, `time`, `datetime`,
-  `json`, `csv`, `logging` e `argparse`, com exemplos independentes, imagens e testes, sem instalação via `pip`.
+```bash
+python run.py historico \
+  --inicio 2026-12-08T00:00:00Z \
+  --fim 2026-12-09T00:00:00Z
+```
 
-## Organização do repositório
+Todos os horários são apresentados em **UTC**.
+O início é incluído no período e o fim é excluído.
+Datas sem offset são interpretadas como UTC; offsets explícitos são convertidos.
 
-| Caminho | Finalidade |
+Para salvar amostras a cada 10 segundos:
+
+```bash
+python run.py monitor --intervalo-historico 10
+```
+
+**Não há exclusão automática do histórico.** O banco pode crescer com o tempo.
+
+## Gerar relatórios
+
+```bash
+python run.py relatorio --formato csv
+python run.py relatorio --formato html
+```
+
+Sem `--saida`, os arquivos recebem nomes com horário UTC na pasta `reports/` da raiz do projeto.
+O terminal informa o caminho criado.
+
+- **CSV:** abre em planilhas e contém resumos, contagens de alertas, todas as amostras e transições do período.
+- **HTML:** abre no navegador, com tema Dracula, estatísticas, os 200 eventos e as 12 amostras mais recentes.
+
+As estatísticas incluem mínimos, médias, máximos e quantidade de amostras válidas.
+As médias são calculadas sobre as amostras salvas; não representam o volume total de tráfego.
+
+Para escolher o período e o arquivo:
+
+```bash
+python run.py relatorio --formato html \
+  --inicio 2026-12-08T00:00:00Z \
+  --fim 2026-12-09T00:00:00Z \
+  --saida reports/resumo.html
+```
+
+Arquivos existentes **não são sobrescritos**. Escolha outro nome para gerar uma nova versão.
+Um caminho relativo em `--saida` é resolvido a partir da pasta atual do terminal.
+
+## Abrir com o comando systemmonitor
+
+Esta etapa é opcional e permite iniciar o programa de qualquer pasta, sem ativar a `.venv` manualmente.
+O comando será local ao seu usuário, sem necessidade de `sudo`.
+
+Na raiz do projeto, veja seu caminho absoluto e prepare a pasta de comandos:
+
+```bash
+pwd
+mkdir -p "$HOME/.local/bin"
+```
+
+Crie o arquivo `~/.local/bin/systemmonitor` no editor de sua preferência com este conteúdo.
+Substitua `/caminho/absoluto/para/SystemMonitor` pelo resultado de `pwd`:
+
+```sh
+#!/bin/sh
+
+PROJECT="/caminho/absoluto/para/SystemMonitor"
+exec "$PROJECT/.venv/bin/python" "$PROJECT/run.py" "$@"
+```
+
+Se o arquivo já existir, confira seu conteúdo antes de alterá-lo.
+Depois, libere a execução e adicione a pasta ao `PATH` da sessão:
+
+```bash
+chmod u+x "$HOME/.local/bin/systemmonitor"
+export PATH="$HOME/.local/bin:$PATH"
+```
+
+Para manter o `PATH` nos próximos terminais, adicione esta linha ao seu `~/.zshrc`, se usa zsh,
+ou `~/.bashrc`, se usa Bash:
+
+```bash
+export PATH="$HOME/.local/bin:$PATH"
+```
+
+No zsh, execute `rehash` caso o comando ainda não seja encontrado.
+
+Agora você pode usar:
+
+```bash
+systemmonitor
+systemmonitor historico --limite 20
+systemmonitor relatorio --formato html
+systemmonitor --help
+```
+
+Esse atalho depende do projeto e da `.venv` no caminho configurado.
+Se mover a pasta ou recriar o ambiente em outro local, ajuste o arquivo.
+Ele não equivale a instalar um pacote distribuível com `apt` ou `pip`.
+
+## Onde ficam os dados
+
+| Caminho padrão | Conteúdo |
 | --- | --- |
-| `README.md` | Apresentação e estado atual do projeto. |
-| `LICENSE` | Licença MIT. |
-| `CONTRIBUTING.md` | Orientações para contribuir. |
-| `SECURITY.md` | Política e canais para relatos de segurança. |
-| `requirements.txt` | Dependências Python. |
-| `run.py` e `src/cli.py` | Comandos de monitoramento, histórico e relatórios. |
-| `src/components/` | Painéis Rich, tabelas, barras e dashboard adaptativo. |
-| `src/services/` | Coleta compartilhada, alertas, sessão e relatórios. |
-| `src/utils/colors.py` e `src/utils/theme.py` | Paleta existente e tema Dracula. |
-| `src/core/config.py` | Configuração compartilhada do banco. |
-| `src/storage/` | Conexão, sessões e modelos SQLAlchemy. |
-| `alembic.ini` e `migrations/` | Configuração e histórico das migrações. |
-| `docs/database.md` | Uso e configuração da persistência. |
-| `docs/monitor.md` | Uso da interface e dos comandos. |
-| `docs/rich.md` | Guia do Rich com exemplos independentes e imagens. |
-| `docs/images/rich/` | Imagens SVG das saídas dos exemplos do Rich. |
-| `docs/psutil.md` | Guia do psutil com exemplos independentes, imagens e testes. |
-| `docs/images/psutil/` | Imagens SVG das saídas dos exemplos do psutil. |
-| `docs/stdlib.md` | Índice dos nove guias da biblioteca padrão do Python. |
-| `docs/images/<modulo>/` | Imagens SVG das saídas dos exemplos de cada módulo. |
-| `tests/` | Testes de coleta, interface, alertas, histórico, relatórios e migrações. |
-| `.github/ISSUE_TEMPLATE/` | Formulários para problemas e propostas. |
-| `.github/PULL_REQUEST_TEMPLATE.md` | Modelo de pull request. |
-| `.github/workflows/ci.yml` | Validação automática de Markdown e YAML. |
-| `.github/dependabot.yml` | Atualização das GitHub Actions utilizadas. |
-| `.github/GITHUB_SETUP.md` | Guia de configurações externas do GitHub. |
-| `.editorconfig` e `.gitattributes` | Padronização de arquivos e finais de linha. |
+| `data/systemmonitor.db` | Histórico das métricas e mudanças de estado dos alertas. |
+| `reports/` | Relatórios gerados, quando não há caminho personalizado. |
 
-## Validação e automações
+O caminho padrão do banco é calculado a partir do projeto, independentemente da pasta de execução.
+Para usar outro banco, mantenha a mesma variável de ambiente ao migrar, monitorar e consultar:
 
-O workflow **CI** executa em pull requests para `main`, em pushes para `main` e manualmente pelo GitHub Actions.
-Ele possui dois checks:
+```bash
+export DATABASE_URL="sqlite:///data/outro-banco.db"
+python -m alembic upgrade head
+python run.py
+```
 
-- **Markdown:** verifica a formatação da documentação, incluindo os arquivos de `.github/`.
-- **YAML:** verifica a sintaxe e o estilo dos arquivos de configuração.
+Caminhos SQLite relativos são resolvidos a partir da raiz do projeto.
+O diretório de destino precisa existir, e arquivos `.env` não são carregados automaticamente.
+Veja o [guia do banco de dados](docs/database.md) para detalhes.
 
-As Actions são fixadas por SHA de commit, e o workflow utiliza apenas permissão de leitura do conteúdo.
-O Dependabot verifica atualizações dessas Actions semanalmente.
+## Atualizar o projeto
 
-Esses checks validam documentação e configuração, não o funcionamento do monitor.
-Os testes Python são executados separadamente, com as dependências do projeto disponíveis:
+Encerre o monitor e faça backup do banco antes de atualizar.
+Se tiver alterações locais no código, preserve-as antes de incorporar novas versões.
+Na raiz do repositório:
+
+```bash
+git pull --ff-only
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m alembic upgrade head
+```
+
+As migrações atuais de atualização preservam os registros existentes.
+Não apague o banco nem execute `downgrade` como forma de atualizar: downgrades podem remover dados.
+
+## Solução de problemas
+
+| Problema | O que conferir |
+| --- | --- |
+| `ModuleNotFoundError` ou módulo `alembic` ausente | Ative a `.venv` e execute `python -m pip install -r requirements.txt`. |
+| `Histórico indisponível` | Confira `DATABASE_URL`, as permissões do banco e execute `python -m alembic upgrade head`. |
+| `systemmonitor: command not found` | Verifique o arquivo em `~/.local/bin`, o `PATH` e, no zsh, execute `rehash`. |
+| `permissão negada: systemmonitor` | Execute `chmod u+x "$HOME/.local/bin/systemmonitor"`. |
+| Interface de rede indisponível | Confira o nome usado em `--interface` e se a conexão está ativa. |
+| Nenhuma amostra no histórico ou relatório | Deixe o monitor aberto e confira o banco e o período consultados. |
+| Relatório já existe | Use outro nome em `--saida`; o programa não sobrescreve arquivos. |
+| Mensagem para ampliar o terminal | Aumente a janela para pelo menos 40 colunas × 12 linhas. |
+
+Se o banco falhar, a coleta ao vivo continua, mas isso não significa que o histórico está sendo salvo.
+A aplicação tenta gravar novamente; amostras perdidas durante a falha não são reconstruídas.
+Não tente corrigir permissões executando o monitor inteiro como root.
+
+## Limitações atuais
+
+- O disco representa apenas o sistema de arquivos `/`, não todos os discos nem a atividade de leitura e escrita.
+- A rede inclui tráfego local e não substitui um teste de velocidade da internet.
+- Ainda não há listagem ou encerramento de processos, notificações externas ou serviço de coleta em segundo plano.
+- Em contêineres, as métricas globais podem não representar os limites específicos do contêiner.
+- O histórico não tem política automática de retenção.
+
+## Documentação e contribuição
+
+- [Guia do monitor](docs/monitor.md): funcionamento detalhado e organização do código.
+- [Banco de dados e migrações](docs/database.md): configuração, estrutura e manutenção do banco.
+- [Guia do Rich](docs/rich.md), [psutil](docs/psutil.md) e [biblioteca padrão](docs/stdlib.md):
+  exemplos independentes para estudar as bibliotecas.
+- [Como contribuir](CONTRIBUTING.md) e [configuração do GitHub](.github/GITHUB_SETUP.md).
+- [Relatar problemas ou sugestões](https://github.com/rafgam10/SystemMonitor/issues/new/choose).
+
+Para executar os testes com as dependências instaladas:
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-A suíte usa bancos temporários e não altera o banco padrão.
+Os testes de persistência usam bancos temporários, sem alterar o banco local.
+A CI atual valida Markdown e YAML; os testes Python são executados separadamente.
 
-Para uma verificação básica antes de enviar alterações:
-
-```bash
-git diff --check
-```
-
-Os validadores completos executam no GitHub, sem exigir a instalação de ferramentas locais.
-As regras ficam em `.markdownlint.json` e `.yamllint.yml`.
-
-## Como contribuir
-
-Leia o [guia de contribuição](CONTRIBUTING.md) antes de abrir um pull request.
-Problemas e sugestões podem ser registrados pelos
-[formulários de issues](https://github.com/rafgam10/SystemMonitor/issues/new/choose).
-
-Para configurar proteções da branch, permissões e opções de segurança, consulte o
-[guia de configuração do GitHub](.github/GITHUB_SETUP.md).
-Essas opções precisam ser ativadas por alguém com acesso administrativo ao repositório.
-
-## Segurança
-
-Não publique vulnerabilidades, credenciais ou informações sensíveis em issues.
-Consulte a [política de segurança](SECURITY.md) para orientar o relato.
+**Privacidade:** o banco e os relatórios podem conter informações do sistema e nomes de interfaces.
+Revise os dados antes de compartilhá-los e não versione esses arquivos locais.
+Para vulnerabilidades, siga a [política de segurança](SECURITY.md), sem publicar credenciais ou detalhes sensíveis.
 
 ## Licença
 
