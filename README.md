@@ -9,9 +9,9 @@ alertas de consumo elevado, histórico local e relatórios CSV/HTML.
 O projeto está em desenvolvimento inicial e ainda não possui versões publicadas.
 A instalação é feita a partir deste repositório.
 
-![Interface Dracula do SystemMonitor com os painéis Status, Alertas e Histórico](docs/images/systemmonitor.png)
+![SystemMonitor com título centralizado e painéis Status, Alertas e Histórico](docs/images/systemmonitor.png)
 
-*Prévia gerada com os componentes da aplicação e dados demonstrativos, sem informações de uma máquina real.*
+*Prévia atualizada com título centralizado e dados demonstrativos, sem informações de uma máquina real.*
 
 ## O que você pode fazer
 
