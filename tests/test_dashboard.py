@@ -7,12 +7,53 @@ from rich.color import Color
 from rich.segment import Segment
 
 from src.components.dashboard import Dashboard
+from src.components.painel import Painel
 from src.monitors.network import NetworkRates
 from src.services.alerts import AlertEvent
 from src.services.collector import MetricSnapshot
 from src.storage.models import SystemMetric
 from src.utils.colors import COLORS
 from src.utils.theme import create_console
+
+
+class PainelTests(unittest.TestCase):
+    def test_header_is_centered_in_regular_and_compact_panels(self) -> None:
+        title = "SystemMonitor v0.1.0"
+        for width in (40, 41, 80, 81, 120, 121):
+            for compact in (False, True):
+                with self.subTest(width=width, compact=compact):
+                    output = StringIO()
+                    console = create_console(
+                        file=output, width=width, color_system=None
+                    )
+                    console.print(Painel(compact=compact))
+                    lines = output.getvalue().splitlines()
+                    self.assertEqual(len(lines), 3 if compact else 5)
+                    line = next(line for line in lines if title in line)
+                    left = line.index(title)
+                    right = len(line) - left - len(title)
+                    self.assertEqual(len(line), width)
+                    self.assertLessEqual(abs(left - right), 1)
+
+    def test_centered_header_keeps_title_color_and_background(self) -> None:
+        console = create_console(
+            file=StringIO(), width=80, force_terminal=True, color_system="truecolor"
+        )
+        title = next(
+            segment
+            for segment in console.render(Painel())
+            if "SystemMonitor v0.1.0" in segment.text
+        )
+        self.assertIsNotNone(title.style)
+        self.assertEqual(
+            title.style.color if title.style else None,
+            Color.parse(COLORS["purple"]),
+        )
+        self.assertEqual(
+            title.style.bgcolor if title.style else None,
+            Color.parse(COLORS["surface"]),
+        )
+        self.assertTrue(title.style.bold if title.style else False)
 
 
 class DashboardTests(unittest.TestCase):

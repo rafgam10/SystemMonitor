@@ -1,3 +1,4 @@
+from rich.align import Align
 from rich.panel import Panel
 from rich.text import Text
 
@@ -11,7 +12,9 @@ class Painel:
 
     def __rich__(self):
         return Panel(
-            Text("SystemMonitor v0.1.0", style=f'bold {COLORS["purple"]}'),
+            Align.center(
+                Text("SystemMonitor v0.1.0", style=f'bold {COLORS["purple"]}')
+            ),
             border_style=COLORS["cyan"],
             style=SURFACE_STYLE,
             padding=(0 if self.compact else 1, 2),

@@ -180,6 +180,7 @@ O HTML contém conteúdo escapado e o CSV protege nomes de interface que poderia
 | `src/storage/history.py` | Consultas e gravações transacionais. |
 | `src/services/reports.py` | Exportações CSV e HTML. |
 | `src/components/dashboard.py` | Layout adaptativo e integração visual. |
+| `src/utils/utils.py` | Construção dos comandos e conversão dos argumentos da CLI. |
 | `src/utils/theme.py` | Tema Rich e tema do relatório HTML. |
 
 Execute a suíte:
