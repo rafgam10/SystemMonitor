@@ -1,0 +1,66 @@
+<svg class="rich-terminal" viewBox="0 0 1238 172.0" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+
+
+
+    .rich-downloads-matrix {
+        font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .rich-downloads-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .rich-downloads-r1 { fill: #98e024 }
+.rich-downloads-r2 { fill: #58d1eb;font-weight: bold }
+.rich-downloads-r3 { fill: #d9d9d9 }
+.rich-downloads-r4 { fill: #58d1eb }
+.rich-downloads-r5 { fill: #729c1f }
+.rich-downloads-r6 { fill: #f4005f }
+.rich-downloads-r7 { fill: #98e024;font-weight: bold }
+    </style>
+
+    <defs>
+    <clipPath id="rich-downloads-clip-terminal">
+      <rect x="0" y="0" width="1219.0" height="121.0" />
+    </clipPath>
+    <clipPath id="rich-downloads-line-0">
+    <rect x="0" y="1.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-downloads-line-1">
+    <rect x="0" y="25.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-downloads-line-2">
+    <rect x="0" y="50.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-downloads-line-3">
+    <rect x="0" y="74.7" width="1220" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#0c0c0c" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1236" height="170" rx="8"/><text class="rich-downloads-title" fill="#d9d9d9" text-anchor="middle" x="618" y="27">Downloads&#160;|&#160;simulação</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#rich-downloads-clip-terminal)">
+    
+    <g class="rich-downloads-matrix">
+    <text class="rich-downloads-r1" x="0" y="20" textLength="463.6" clip-path="url(#rich-downloads-line-0)">─────────────────────────────────────&#160;</text><text class="rich-downloads-r2" x="463.6" y="20" textLength="292.8" clip-path="url(#rich-downloads-line-0)">Transferências&#160;simuladas</text><text class="rich-downloads-r1" x="756.4" y="20" textLength="463.6" clip-path="url(#rich-downloads-line-0)">&#160;─────────────────────────────────────</text><text class="rich-downloads-r3" x="1220" y="20" textLength="12.2" clip-path="url(#rich-downloads-line-0)">
+</text><text class="rich-downloads-r4" x="0" y="44.4" textLength="183" clip-path="url(#rich-downloads-line-1)">catalogo.zip&#160;&#160;&#160;</text><text class="rich-downloads-r5" x="195.2" y="44.4" textLength="695.4" clip-path="url(#rich-downloads-line-1)">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</text><text class="rich-downloads-r6" x="902.8" y="44.4" textLength="48.8" clip-path="url(#rich-downloads-line-1)">100%</text><text class="rich-downloads-r1" x="963.8" y="44.4" textLength="134.2" clip-path="url(#rich-downloads-line-1)">8.0/8.0&#160;MiB</text><text class="rich-downloads-r3" x="1110.2" y="44.4" textLength="109.8" clip-path="url(#rich-downloads-line-1)">Concluído</text><text class="rich-downloads-r3" x="1220" y="44.4" textLength="12.2" clip-path="url(#rich-downloads-line-1)">
+</text><text class="rich-downloads-r4" x="0" y="68.8" textLength="183" clip-path="url(#rich-downloads-line-2)">fotografias.zip</text><text class="rich-downloads-r5" x="195.2" y="68.8" textLength="695.4" clip-path="url(#rich-downloads-line-2)">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</text><text class="rich-downloads-r6" x="902.8" y="68.8" textLength="48.8" clip-path="url(#rich-downloads-line-2)">100%</text><text class="rich-downloads-r1" x="963.8" y="68.8" textLength="134.2" clip-path="url(#rich-downloads-line-2)">5.0/5.0&#160;MiB</text><text class="rich-downloads-r3" x="1110.2" y="68.8" textLength="109.8" clip-path="url(#rich-downloads-line-2)">Concluído</text><text class="rich-downloads-r3" x="1220" y="68.8" textLength="12.2" clip-path="url(#rich-downloads-line-2)">
+</text><text class="rich-downloads-r4" x="0" y="93.2" textLength="183" clip-path="url(#rich-downloads-line-3)">manual.pdf&#160;&#160;&#160;&#160;&#160;</text><text class="rich-downloads-r5" x="195.2" y="93.2" textLength="695.4" clip-path="url(#rich-downloads-line-3)">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</text><text class="rich-downloads-r6" x="902.8" y="93.2" textLength="48.8" clip-path="url(#rich-downloads-line-3)">100%</text><text class="rich-downloads-r1" x="963.8" y="93.2" textLength="134.2" clip-path="url(#rich-downloads-line-3)">2.0/2.0&#160;MiB</text><text class="rich-downloads-r3" x="1110.2" y="93.2" textLength="109.8" clip-path="url(#rich-downloads-line-3)">Concluído</text><text class="rich-downloads-r3" x="1220" y="93.2" textLength="12.2" clip-path="url(#rich-downloads-line-3)">
+</text><text class="rich-downloads-r7" x="0" y="117.6" textLength="12.2" clip-path="url(#rich-downloads-line-4)">3</text><text class="rich-downloads-r1" x="12.2" y="117.6" textLength="793" clip-path="url(#rich-downloads-line-4)">&#160;transferências&#160;fictícias&#160;concluídas.&#160;Nenhum&#160;arquivo&#160;foi&#160;baixado.</text><text class="rich-downloads-r3" x="1220" y="117.6" textLength="12.2" clip-path="url(#rich-downloads-line-4)">
+</text>
+    </g>
+    </g>
+</svg>

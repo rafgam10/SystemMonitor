@@ -1,0 +1,134 @@
+<svg class="rich-terminal" viewBox="0 0 1238 586.8" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+
+
+
+    .rich-loja-virtual-matrix {
+        font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .rich-loja-virtual-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .rich-loja-virtual-r1 { fill: #58d1eb }
+.rich-loja-virtual-r2 { fill: #d9d9d9 }
+.rich-loja-virtual-r3 { fill: #58d1eb;font-weight: bold }
+.rich-loja-virtual-r4 { fill: #98e024 }
+.rich-loja-virtual-r5 { fill: #fd971f }
+.rich-loja-virtual-r6 { fill: #d9d9d9;font-style: italic; }
+.rich-loja-virtual-r7 { fill: #d9d9d9;font-weight: bold }
+    </style>
+
+    <defs>
+    <clipPath id="rich-loja-virtual-clip-terminal">
+      <rect x="0" y="0" width="1219.0" height="535.8" />
+    </clipPath>
+    <clipPath id="rich-loja-virtual-line-0">
+    <rect x="0" y="1.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-1">
+    <rect x="0" y="25.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-2">
+    <rect x="0" y="50.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-3">
+    <rect x="0" y="74.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-4">
+    <rect x="0" y="99.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-5">
+    <rect x="0" y="123.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-6">
+    <rect x="0" y="147.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-7">
+    <rect x="0" y="172.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-8">
+    <rect x="0" y="196.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-9">
+    <rect x="0" y="221.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-10">
+    <rect x="0" y="245.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-11">
+    <rect x="0" y="269.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-12">
+    <rect x="0" y="294.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-13">
+    <rect x="0" y="318.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-14">
+    <rect x="0" y="343.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-15">
+    <rect x="0" y="367.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-16">
+    <rect x="0" y="391.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-17">
+    <rect x="0" y="416.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-18">
+    <rect x="0" y="440.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-19">
+    <rect x="0" y="465.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-loja-virtual-line-20">
+    <rect x="0" y="489.5" width="1220" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#0c0c0c" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1236" height="584.8" rx="8"/><text class="rich-loja-virtual-title" fill="#d9d9d9" text-anchor="middle" x="618" y="27">Loja&#160;Aurora&#160;|&#160;vendas&#160;fictícias</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#rich-loja-virtual-clip-terminal)">
+    
+    <g class="rich-loja-virtual-matrix">
+    <text class="rich-loja-virtual-r1" x="0" y="20" textLength="1220" clip-path="url(#rich-loja-virtual-line-0)">╭──────────────────────────────────────────────────────────────────────────────────────────────────╮</text><text class="rich-loja-virtual-r2" x="1220" y="20" textLength="12.2" clip-path="url(#rich-loja-virtual-line-0)">
+</text><text class="rich-loja-virtual-r1" x="0" y="44.4" textLength="12.2" clip-path="url(#rich-loja-virtual-line-1)">│</text><text class="rich-loja-virtual-r3" x="402.6" y="44.4" textLength="402.6" clip-path="url(#rich-loja-virtual-line-1)">Loja&#160;Aurora&#160;|&#160;relatório&#160;de&#160;vendas</text><text class="rich-loja-virtual-r1" x="1207.8" y="44.4" textLength="12.2" clip-path="url(#rich-loja-virtual-line-1)">│</text><text class="rich-loja-virtual-r2" x="1220" y="44.4" textLength="12.2" clip-path="url(#rich-loja-virtual-line-1)">
+</text><text class="rich-loja-virtual-r1" x="0" y="68.8" textLength="1220" clip-path="url(#rich-loja-virtual-line-2)">╰──────────────────────────────────────────────────────────────────────────────────────────────────╯</text><text class="rich-loja-virtual-r2" x="1220" y="68.8" textLength="12.2" clip-path="url(#rich-loja-virtual-line-2)">
+</text><text class="rich-loja-virtual-r4" x="0" y="93.2" textLength="24.4" clip-path="url(#rich-loja-virtual-line-3)">╭─</text><text class="rich-loja-virtual-r4" x="24.4" y="93.2" textLength="48.8" clip-path="url(#rich-loja-virtual-line-3)">────</text><text class="rich-loja-virtual-r4" x="73.2" y="93.2" textLength="244" clip-path="url(#rich-loja-virtual-line-3)">&#160;Receita&#160;confirmada&#160;</text><text class="rich-loja-virtual-r4" x="317.2" y="93.2" textLength="61" clip-path="url(#rich-loja-virtual-line-3)">─────</text><text class="rich-loja-virtual-r4" x="378.2" y="93.2" textLength="24.4" clip-path="url(#rich-loja-virtual-line-3)">─╮</text><text class="rich-loja-virtual-r1" x="402.6" y="93.2" textLength="24.4" clip-path="url(#rich-loja-virtual-line-3)">╭─</text><text class="rich-loja-virtual-r1" x="427" y="93.2" textLength="85.4" clip-path="url(#rich-loja-virtual-line-3)">───────</text><text class="rich-loja-virtual-r1" x="512.4" y="93.2" textLength="183" clip-path="url(#rich-loja-virtual-line-3)">&#160;Pedidos&#160;pagos&#160;</text><text class="rich-loja-virtual-r1" x="695.4" y="93.2" textLength="85.4" clip-path="url(#rich-loja-virtual-line-3)">───────</text><text class="rich-loja-virtual-r1" x="780.8" y="93.2" textLength="24.4" clip-path="url(#rich-loja-virtual-line-3)">─╮</text><text class="rich-loja-virtual-r5" x="805.2" y="93.2" textLength="24.4" clip-path="url(#rich-loja-virtual-line-3)">╭─</text><text class="rich-loja-virtual-r5" x="829.6" y="93.2" textLength="48.8" clip-path="url(#rich-loja-virtual-line-3)">────</text><text class="rich-loja-virtual-r5" x="878.4" y="93.2" textLength="268.4" clip-path="url(#rich-loja-virtual-line-3)">&#160;Aguardando&#160;pagamento&#160;</text><text class="rich-loja-virtual-r5" x="1146.8" y="93.2" textLength="48.8" clip-path="url(#rich-loja-virtual-line-3)">────</text><text class="rich-loja-virtual-r5" x="1195.6" y="93.2" textLength="24.4" clip-path="url(#rich-loja-virtual-line-3)">─╮</text><text class="rich-loja-virtual-r2" x="1220" y="93.2" textLength="12.2" clip-path="url(#rich-loja-virtual-line-3)">
+</text><text class="rich-loja-virtual-r4" x="0" y="117.6" textLength="12.2" clip-path="url(#rich-loja-virtual-line-4)">│</text><text class="rich-loja-virtual-r2" x="146.4" y="117.6" textLength="109.8" clip-path="url(#rich-loja-virtual-line-4)">R$&#160;569,70</text><text class="rich-loja-virtual-r4" x="390.4" y="117.6" textLength="12.2" clip-path="url(#rich-loja-virtual-line-4)">│</text><text class="rich-loja-virtual-r1" x="402.6" y="117.6" textLength="12.2" clip-path="url(#rich-loja-virtual-line-4)">│</text><text class="rich-loja-virtual-r2" x="597.8" y="117.6" textLength="12.2" clip-path="url(#rich-loja-virtual-line-4)">3</text><text class="rich-loja-virtual-r1" x="793" y="117.6" textLength="12.2" clip-path="url(#rich-loja-virtual-line-4)">│</text><text class="rich-loja-virtual-r5" x="805.2" y="117.6" textLength="12.2" clip-path="url(#rich-loja-virtual-line-4)">│</text><text class="rich-loja-virtual-r2" x="1000.4" y="117.6" textLength="12.2" clip-path="url(#rich-loja-virtual-line-4)">1</text><text class="rich-loja-virtual-r5" x="1207.8" y="117.6" textLength="12.2" clip-path="url(#rich-loja-virtual-line-4)">│</text><text class="rich-loja-virtual-r2" x="1220" y="117.6" textLength="12.2" clip-path="url(#rich-loja-virtual-line-4)">
+</text><text class="rich-loja-virtual-r4" x="0" y="142" textLength="12.2" clip-path="url(#rich-loja-virtual-line-5)">│</text><text class="rich-loja-virtual-r4" x="390.4" y="142" textLength="12.2" clip-path="url(#rich-loja-virtual-line-5)">│</text><text class="rich-loja-virtual-r1" x="402.6" y="142" textLength="12.2" clip-path="url(#rich-loja-virtual-line-5)">│</text><text class="rich-loja-virtual-r1" x="793" y="142" textLength="12.2" clip-path="url(#rich-loja-virtual-line-5)">│</text><text class="rich-loja-virtual-r5" x="805.2" y="142" textLength="12.2" clip-path="url(#rich-loja-virtual-line-5)">│</text><text class="rich-loja-virtual-r5" x="1207.8" y="142" textLength="12.2" clip-path="url(#rich-loja-virtual-line-5)">│</text><text class="rich-loja-virtual-r2" x="1220" y="142" textLength="12.2" clip-path="url(#rich-loja-virtual-line-5)">
+</text><text class="rich-loja-virtual-r4" x="0" y="166.4" textLength="12.2" clip-path="url(#rich-loja-virtual-line-6)">│</text><text class="rich-loja-virtual-r4" x="390.4" y="166.4" textLength="12.2" clip-path="url(#rich-loja-virtual-line-6)">│</text><text class="rich-loja-virtual-r1" x="402.6" y="166.4" textLength="12.2" clip-path="url(#rich-loja-virtual-line-6)">│</text><text class="rich-loja-virtual-r1" x="793" y="166.4" textLength="12.2" clip-path="url(#rich-loja-virtual-line-6)">│</text><text class="rich-loja-virtual-r5" x="805.2" y="166.4" textLength="12.2" clip-path="url(#rich-loja-virtual-line-6)">│</text><text class="rich-loja-virtual-r5" x="1207.8" y="166.4" textLength="12.2" clip-path="url(#rich-loja-virtual-line-6)">│</text><text class="rich-loja-virtual-r2" x="1220" y="166.4" textLength="12.2" clip-path="url(#rich-loja-virtual-line-6)">
+</text><text class="rich-loja-virtual-r4" x="0" y="190.8" textLength="402.6" clip-path="url(#rich-loja-virtual-line-7)">╰───────────────────────────────╯</text><text class="rich-loja-virtual-r1" x="402.6" y="190.8" textLength="402.6" clip-path="url(#rich-loja-virtual-line-7)">╰───────────────────────────────╯</text><text class="rich-loja-virtual-r5" x="805.2" y="190.8" textLength="414.8" clip-path="url(#rich-loja-virtual-line-7)">╰────────────────────────────────╯</text><text class="rich-loja-virtual-r2" x="1220" y="190.8" textLength="12.2" clip-path="url(#rich-loja-virtual-line-7)">
+</text><text class="rich-loja-virtual-r2" x="0" y="215.2" textLength="1220" clip-path="url(#rich-loja-virtual-line-8)">╭──────────────────────────────────────────────────────────────────────────────────────────────────╮</text><text class="rich-loja-virtual-r2" x="1220" y="215.2" textLength="12.2" clip-path="url(#rich-loja-virtual-line-8)">
+</text><text class="rich-loja-virtual-r2" x="0" y="239.6" textLength="12.2" clip-path="url(#rich-loja-virtual-line-9)">│</text><text class="rich-loja-virtual-r6" x="24.4" y="239.6" textLength="1171.2" clip-path="url(#rich-loja-virtual-line-9)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Últimos&#160;pedidos&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r2" x="1207.8" y="239.6" textLength="12.2" clip-path="url(#rich-loja-virtual-line-9)">│</text><text class="rich-loja-virtual-r2" x="1220" y="239.6" textLength="12.2" clip-path="url(#rich-loja-virtual-line-9)">
+</text><text class="rich-loja-virtual-r2" x="0" y="264" textLength="12.2" clip-path="url(#rich-loja-virtual-line-10)">│</text><text class="rich-loja-virtual-r2" x="1207.8" y="264" textLength="12.2" clip-path="url(#rich-loja-virtual-line-10)">│</text><text class="rich-loja-virtual-r2" x="1220" y="264" textLength="12.2" clip-path="url(#rich-loja-virtual-line-10)">
+</text><text class="rich-loja-virtual-r2" x="0" y="288.4" textLength="12.2" clip-path="url(#rich-loja-virtual-line-11)">│</text><text class="rich-loja-virtual-r7" x="48.8" y="288.4" textLength="170.8" clip-path="url(#rich-loja-virtual-line-11)">Pedido&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r7" x="256.2" y="288.4" textLength="195.2" clip-path="url(#rich-loja-virtual-line-11)">Cliente&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r7" x="488" y="288.4" textLength="183" clip-path="url(#rich-loja-virtual-line-11)">Produto&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r7" x="707.6" y="288.4" textLength="231.8" clip-path="url(#rich-loja-virtual-line-11)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Total</text><text class="rich-loja-virtual-r7" x="976" y="288.4" textLength="195.2" clip-path="url(#rich-loja-virtual-line-11)">Situação&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r2" x="1207.8" y="288.4" textLength="12.2" clip-path="url(#rich-loja-virtual-line-11)">│</text><text class="rich-loja-virtual-r2" x="1220" y="288.4" textLength="12.2" clip-path="url(#rich-loja-virtual-line-11)">
+</text><text class="rich-loja-virtual-r2" x="0" y="312.8" textLength="12.2" clip-path="url(#rich-loja-virtual-line-12)">│</text><text class="rich-loja-virtual-r2" x="24.4" y="312.8" textLength="1171.2" clip-path="url(#rich-loja-virtual-line-12)">&#160;━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━&#160;</text><text class="rich-loja-virtual-r2" x="1207.8" y="312.8" textLength="12.2" clip-path="url(#rich-loja-virtual-line-12)">│</text><text class="rich-loja-virtual-r2" x="1220" y="312.8" textLength="12.2" clip-path="url(#rich-loja-virtual-line-12)">
+</text><text class="rich-loja-virtual-r2" x="0" y="337.2" textLength="12.2" clip-path="url(#rich-loja-virtual-line-13)">│</text><text class="rich-loja-virtual-r1" x="48.8" y="337.2" textLength="170.8" clip-path="url(#rich-loja-virtual-line-13)">1042&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r2" x="256.2" y="337.2" textLength="195.2" clip-path="url(#rich-loja-virtual-line-13)">Ana&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r2" x="488" y="337.2" textLength="183" clip-path="url(#rich-loja-virtual-line-13)">Teclado&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r2" x="707.6" y="337.2" textLength="231.8" clip-path="url(#rich-loja-virtual-line-13)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;R$&#160;249,90</text><text class="rich-loja-virtual-r4" x="976" y="337.2" textLength="195.2" clip-path="url(#rich-loja-virtual-line-13)">Pago&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r2" x="1207.8" y="337.2" textLength="12.2" clip-path="url(#rich-loja-virtual-line-13)">│</text><text class="rich-loja-virtual-r2" x="1220" y="337.2" textLength="12.2" clip-path="url(#rich-loja-virtual-line-13)">
+</text><text class="rich-loja-virtual-r2" x="0" y="361.6" textLength="12.2" clip-path="url(#rich-loja-virtual-line-14)">│</text><text class="rich-loja-virtual-r1" x="48.8" y="361.6" textLength="170.8" clip-path="url(#rich-loja-virtual-line-14)">1043&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r2" x="256.2" y="361.6" textLength="195.2" clip-path="url(#rich-loja-virtual-line-14)">Bruno&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r2" x="488" y="361.6" textLength="183" clip-path="url(#rich-loja-virtual-line-14)">Mochila&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r2" x="707.6" y="361.6" textLength="231.8" clip-path="url(#rich-loja-virtual-line-14)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;R$&#160;189,90</text><text class="rich-loja-virtual-r4" x="976" y="361.6" textLength="195.2" clip-path="url(#rich-loja-virtual-line-14)">Pago&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r2" x="1207.8" y="361.6" textLength="12.2" clip-path="url(#rich-loja-virtual-line-14)">│</text><text class="rich-loja-virtual-r2" x="1220" y="361.6" textLength="12.2" clip-path="url(#rich-loja-virtual-line-14)">
+</text><text class="rich-loja-virtual-r2" x="0" y="386" textLength="12.2" clip-path="url(#rich-loja-virtual-line-15)">│</text><text class="rich-loja-virtual-r1" x="48.8" y="386" textLength="170.8" clip-path="url(#rich-loja-virtual-line-15)">1044&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r2" x="256.2" y="386" textLength="195.2" clip-path="url(#rich-loja-virtual-line-15)">Carla&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r2" x="488" y="386" textLength="183" clip-path="url(#rich-loja-virtual-line-15)">Caneca&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r2" x="707.6" y="386" textLength="231.8" clip-path="url(#rich-loja-virtual-line-15)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;R$&#160;39,90</text><text class="rich-loja-virtual-r5" x="976" y="386" textLength="195.2" clip-path="url(#rich-loja-virtual-line-15)">Pendente&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r2" x="1207.8" y="386" textLength="12.2" clip-path="url(#rich-loja-virtual-line-15)">│</text><text class="rich-loja-virtual-r2" x="1220" y="386" textLength="12.2" clip-path="url(#rich-loja-virtual-line-15)">
+</text><text class="rich-loja-virtual-r2" x="0" y="410.4" textLength="12.2" clip-path="url(#rich-loja-virtual-line-16)">│</text><text class="rich-loja-virtual-r1" x="48.8" y="410.4" textLength="170.8" clip-path="url(#rich-loja-virtual-line-16)">1045&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r2" x="256.2" y="410.4" textLength="195.2" clip-path="url(#rich-loja-virtual-line-16)">Davi&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r2" x="488" y="410.4" textLength="183" clip-path="url(#rich-loja-virtual-line-16)">Fone&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r2" x="707.6" y="410.4" textLength="231.8" clip-path="url(#rich-loja-virtual-line-16)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;R$&#160;129,90</text><text class="rich-loja-virtual-r4" x="976" y="410.4" textLength="195.2" clip-path="url(#rich-loja-virtual-line-16)">Pago&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-loja-virtual-r2" x="1207.8" y="410.4" textLength="12.2" clip-path="url(#rich-loja-virtual-line-16)">│</text><text class="rich-loja-virtual-r2" x="1220" y="410.4" textLength="12.2" clip-path="url(#rich-loja-virtual-line-16)">
+</text><text class="rich-loja-virtual-r2" x="0" y="434.8" textLength="12.2" clip-path="url(#rich-loja-virtual-line-17)">│</text><text class="rich-loja-virtual-r2" x="1207.8" y="434.8" textLength="12.2" clip-path="url(#rich-loja-virtual-line-17)">│</text><text class="rich-loja-virtual-r2" x="1220" y="434.8" textLength="12.2" clip-path="url(#rich-loja-virtual-line-17)">
+</text><text class="rich-loja-virtual-r2" x="0" y="459.2" textLength="12.2" clip-path="url(#rich-loja-virtual-line-18)">│</text><text class="rich-loja-virtual-r2" x="1207.8" y="459.2" textLength="12.2" clip-path="url(#rich-loja-virtual-line-18)">│</text><text class="rich-loja-virtual-r2" x="1220" y="459.2" textLength="12.2" clip-path="url(#rich-loja-virtual-line-18)">
+</text><text class="rich-loja-virtual-r2" x="0" y="483.6" textLength="12.2" clip-path="url(#rich-loja-virtual-line-19)">│</text><text class="rich-loja-virtual-r2" x="1207.8" y="483.6" textLength="12.2" clip-path="url(#rich-loja-virtual-line-19)">│</text><text class="rich-loja-virtual-r2" x="1220" y="483.6" textLength="12.2" clip-path="url(#rich-loja-virtual-line-19)">
+</text><text class="rich-loja-virtual-r2" x="0" y="508" textLength="12.2" clip-path="url(#rich-loja-virtual-line-20)">│</text><text class="rich-loja-virtual-r2" x="1207.8" y="508" textLength="12.2" clip-path="url(#rich-loja-virtual-line-20)">│</text><text class="rich-loja-virtual-r2" x="1220" y="508" textLength="12.2" clip-path="url(#rich-loja-virtual-line-20)">
+</text><text class="rich-loja-virtual-r2" x="0" y="532.4" textLength="24.4" clip-path="url(#rich-loja-virtual-line-21)">╰─</text><text class="rich-loja-virtual-r2" x="24.4" y="532.4" textLength="1171.2" clip-path="url(#rich-loja-virtual-line-21)">───────────────────────&#160;Dados&#160;fictícios;&#160;nenhum&#160;pagamento&#160;foi&#160;processado&#160;───────────────────────</text><text class="rich-loja-virtual-r2" x="1195.6" y="532.4" textLength="24.4" clip-path="url(#rich-loja-virtual-line-21)">─╯</text><text class="rich-loja-virtual-r2" x="1220" y="532.4" textLength="12.2" clip-path="url(#rich-loja-virtual-line-21)">
+</text>
+    </g>
+    </g>
+</svg>

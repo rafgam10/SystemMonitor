@@ -65,8 +65,8 @@ Nas opções de segurança disponíveis para o repositório:
 - Habilite a detecção de segredos e a proteção contra envio de segredos, quando disponíveis.
 
 O arquivo `.github/dependabot.yml` programa atualizações das GitHub Actions às segundas-feiras,
-às **09:00 UTC**. Ele não configura atualizações de dependências da aplicação, pois ainda não existe
-manifesto de dependências.
+às **09:00 UTC**. As dependências Python estão em `requirements.txt`; sua atualização pelo Dependabot
+ainda não está configurada.
 
 Enquanto o relato privado não estiver habilitado, a política de segurança orienta solicitar um canal
 privado sem divulgar os detalhes da vulnerabilidade.

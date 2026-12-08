@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 116" role="img" aria-labelledby="subprocess-falha-title subprocess-falha-desc">
+  <title id="subprocess-falha-title">subprocess | erro tratado</title>
+  <desc id="subprocess-falha-desc">Saída real de um exemplo fictício da biblioteca padrão do Python. Captura estática.</desc>
+  <style>
+    .terminal-text {
+      font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+      font-size: 16px;
+      fill: #e5e7eb;
+    }
+    .terminal-title { font-family: sans-serif; font-size: 16px; fill: #e5e7eb; font-weight: bold; }
+  </style>
+  <rect x="1" y="1" width="638" height="114" rx="10" fill="#0c0c0c" stroke="#4b5563"/>
+  <circle cx="26" cy="25" r="6" fill="#ff5f57"/>
+  <circle cx="46" cy="25" r="6" fill="#febc2e"/>
+  <circle cx="66" cy="25" r="6" fill="#28c840"/>
+  <text class="terminal-title" x="320" y="31" text-anchor="middle">subprocess | erro tratado</text>
+  <g class="terminal-text">
+    <text x="22" y="76" xml:space="preserve">Falha tratada: código 2</text>
+    <text x="22" y="100" xml:space="preserve">Diagnóstico: Entrada inválida</text>
+  </g>
+</svg>

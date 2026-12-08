@@ -1,0 +1,53 @@
+<svg class="rich-terminal" viewBox="0 0 1238 98.8" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+
+
+
+    .rich-texto-por-trecho-matrix {
+        font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .rich-texto-por-trecho-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .rich-texto-por-trecho-r1 { fill: #d9d9d9;font-weight: bold;text-decoration: underline; }
+.rich-texto-por-trecho-r2 { fill: #d9d9d9;font-weight: bold }
+.rich-texto-por-trecho-r3 { fill: #58d1eb;font-weight: bold }
+.rich-texto-por-trecho-r4 { fill: #98e024;font-weight: bold }
+.rich-texto-por-trecho-r5 { fill: #d9d9d9 }
+.rich-texto-por-trecho-r6 { fill: #fd971f }
+    </style>
+
+    <defs>
+    <clipPath id="rich-texto-por-trecho-clip-terminal">
+      <rect x="0" y="0" width="1219.0" height="47.8" />
+    </clipPath>
+    <clipPath id="rich-texto-por-trecho-line-0">
+    <rect x="0" y="1.5" width="1220" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#0c0c0c" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1236" height="96.8" rx="8"/><text class="rich-texto-por-trecho-title" fill="#d9d9d9" text-anchor="middle" x="618" y="27">Text&#160;|&#160;estilos&#160;por&#160;trecho</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#rich-texto-por-trecho-clip-terminal)">
+    
+    <g class="rich-texto-por-trecho-matrix">
+    <text class="rich-texto-por-trecho-r1" x="0" y="20" textLength="73.2" clip-path="url(#rich-texto-por-trecho-line-0)">Pedido</text><text class="rich-texto-por-trecho-r2" x="73.2" y="20" textLength="24.4" clip-path="url(#rich-texto-por-trecho-line-0)">:&#160;</text><text class="rich-texto-por-trecho-r3" x="97.6" y="20" textLength="61" clip-path="url(#rich-texto-por-trecho-line-0)">#1042</text><text class="rich-texto-por-trecho-r4" x="158.6" y="20" textLength="134.2" clip-path="url(#rich-texto-por-trecho-line-0)">&#160;confirmado</text><text class="rich-texto-por-trecho-r5" x="1220" y="20" textLength="12.2" clip-path="url(#rich-texto-por-trecho-line-0)">
+</text><text class="rich-texto-por-trecho-r6" x="0" y="44.4" textLength="353.8" clip-path="url(#rich-texto-por-trecho-line-1)">Markup&#160;conhecido&#160;e&#160;controlado</text><text class="rich-texto-por-trecho-r5" x="1220" y="44.4" textLength="12.2" clip-path="url(#rich-texto-por-trecho-line-1)">
+</text>
+    </g>
+    </g>
+</svg>

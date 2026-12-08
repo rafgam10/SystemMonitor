@@ -18,7 +18,7 @@
 ## Validação
 
 <!-- Descreva o que foi verificado e os resultados. Diferencie lint de testes da aplicação. -->
-<!-- No estágio inicial, não há aplicação executável nem suíte de testes. -->
+<!-- O monitor ainda não está pronto. Para alterações de persistência, execute os testes em tests/. -->
 
 ## Checklist
 

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 236" role="img" aria-labelledby="logging-rotacao-title logging-rotacao-desc">
+  <title id="logging-rotacao-title">logging | arquivos temporários e rotação</title>
+  <desc id="logging-rotacao-desc">Saída real de um exemplo fictício da biblioteca padrão do Python. Captura estática.</desc>
+  <style>
+    .terminal-text {
+      font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+      font-size: 16px;
+      fill: #e5e7eb;
+    }
+    .terminal-title { font-family: sans-serif; font-size: 16px; fill: #e5e7eb; font-weight: bold; }
+  </style>
+  <rect x="1" y="1" width="638" height="234" rx="10" fill="#0c0c0c" stroke="#4b5563"/>
+  <circle cx="26" cy="25" r="6" fill="#ff5f57"/>
+  <circle cx="46" cy="25" r="6" fill="#febc2e"/>
+  <circle cx="66" cy="25" r="6" fill="#28c840"/>
+  <text class="terminal-title" x="320" y="31" text-anchor="middle">logging | arquivos temporários e rotação</text>
+  <g class="terminal-text">
+    <text x="22" y="76" xml:space="preserve">Arquivos temporários gerados:</text>
+    <text x="22" y="100" xml:space="preserve">- eventos.log</text>
+    <text x="22" y="124" xml:space="preserve">- eventos.log.1</text>
+    <text x="22" y="148" xml:space="preserve">- eventos.log.2</text>
+    <text x="22" y="172" xml:space="preserve">Conteúdo do arquivo atual:</text>
+    <text x="22" y="196" xml:space="preserve">INFO | Evento demonstrativo 07</text>
+    <text x="22" y="220" xml:space="preserve">INFO | Evento demonstrativo 08</text>
+  </g>
+</svg>

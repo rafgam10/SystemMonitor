@@ -1,0 +1,55 @@
+<svg class="rich-terminal" viewBox="0 0 1238 123.19999999999999" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+
+
+
+    .rich-tema-matrix {
+        font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .rich-tema-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .rich-tema-r1 { fill: #58d1eb;font-weight: bold }
+.rich-tema-r2 { fill: #d9d9d9 }
+.rich-tema-r3 { fill: #98e024;font-weight: bold }
+.rich-tema-r4 { fill: #fd971f }
+    </style>
+
+    <defs>
+    <clipPath id="rich-tema-clip-terminal">
+      <rect x="0" y="0" width="1219.0" height="72.19999999999999" />
+    </clipPath>
+    <clipPath id="rich-tema-line-0">
+    <rect x="0" y="1.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-tema-line-1">
+    <rect x="0" y="25.9" width="1220" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#0c0c0c" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1236" height="121.2" rx="8"/><text class="rich-tema-title" fill="#d9d9d9" text-anchor="middle" x="618" y="27">Theme&#160;|&#160;estilos&#160;semânticos</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#rich-tema-clip-terminal)">
+    
+    <g class="rich-tema-matrix">
+    <text class="rich-tema-r1" x="0" y="20" textLength="280.6" clip-path="url(#rich-tema-line-0)">Resultado&#160;da&#160;importação</text><text class="rich-tema-r2" x="1220" y="20" textLength="12.2" clip-path="url(#rich-tema-line-0)">
+</text><text class="rich-tema-r1" x="0" y="44.4" textLength="24.4" clip-path="url(#rich-tema-line-1)">18</text><text class="rich-tema-r3" x="24.4" y="44.4" textLength="256.2" clip-path="url(#rich-tema-line-1)">&#160;registros&#160;importados</text><text class="rich-tema-r2" x="1220" y="44.4" textLength="12.2" clip-path="url(#rich-tema-line-1)">
+</text><text class="rich-tema-r1" x="0" y="68.8" textLength="12.2" clip-path="url(#rich-tema-line-2)">2</text><text class="rich-tema-r4" x="12.2" y="68.8" textLength="366" clip-path="url(#rich-tema-line-2)">&#160;registros&#160;precisam&#160;de&#160;revisão</text><text class="rich-tema-r2" x="1220" y="68.8" textLength="12.2" clip-path="url(#rich-tema-line-2)">
+</text>
+    </g>
+    </g>
+</svg>

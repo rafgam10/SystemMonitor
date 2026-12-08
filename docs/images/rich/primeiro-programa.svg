@@ -1,0 +1,55 @@
+<svg class="rich-terminal" viewBox="0 0 1238 123.19999999999999" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+
+
+
+    .rich-primeiro-programa-matrix {
+        font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .rich-primeiro-programa-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .rich-primeiro-programa-r1 { fill: #98e024;font-weight: bold }
+.rich-primeiro-programa-r2 { fill: #d9d9d9 }
+.rich-primeiro-programa-r3 { fill: #58d1eb }
+.rich-primeiro-programa-r4 { fill: #98e024 }
+    </style>
+
+    <defs>
+    <clipPath id="rich-primeiro-programa-clip-terminal">
+      <rect x="0" y="0" width="1219.0" height="72.19999999999999" />
+    </clipPath>
+    <clipPath id="rich-primeiro-programa-line-0">
+    <rect x="0" y="1.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-primeiro-programa-line-1">
+    <rect x="0" y="25.9" width="1220" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#0c0c0c" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1236" height="121.2" rx="8"/><text class="rich-primeiro-programa-title" fill="#d9d9d9" text-anchor="middle" x="618" y="27">Primeiro&#160;programa</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#rich-primeiro-programa-clip-terminal)">
+    
+    <g class="rich-primeiro-programa-matrix">
+    <text class="rich-primeiro-programa-r1" x="0" y="20" textLength="122" clip-path="url(#rich-primeiro-programa-line-0)">Olá,&#160;Rich!</text><text class="rich-primeiro-programa-r2" x="1220" y="20" textLength="12.2" clip-path="url(#rich-primeiro-programa-line-0)">
+</text><text class="rich-primeiro-programa-r3" x="0" y="44.4" textLength="280.6" clip-path="url(#rich-primeiro-programa-line-1)">Informações&#160;importantes</text><text class="rich-primeiro-programa-r2" x="1220" y="44.4" textLength="12.2" clip-path="url(#rich-primeiro-programa-line-1)">
+</text><text class="rich-primeiro-programa-r4" x="0" y="68.8" textLength="500.2" clip-path="url(#rich-primeiro-programa-line-2)">────────────────────────────────────────&#160;</text><text class="rich-primeiro-programa-r2" x="500.2" y="68.8" textLength="207.4" clip-path="url(#rich-primeiro-programa-line-2)">Primeiro&#160;programa</text><text class="rich-primeiro-programa-r4" x="707.6" y="68.8" textLength="512.4" clip-path="url(#rich-primeiro-programa-line-2)">&#160;─────────────────────────────────────────</text><text class="rich-primeiro-programa-r2" x="1220" y="68.8" textLength="12.2" clip-path="url(#rich-primeiro-programa-line-2)">
+</text>
+    </g>
+    </g>
+</svg>

@@ -1,0 +1,117 @@
+<svg class="rich-terminal" viewBox="0 0 1238 440.4" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+
+
+
+    .rich-logging-matrix {
+        font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .rich-logging-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .rich-logging-r1 { fill: #398291 }
+.rich-logging-r2 { fill: #9d65ff }
+.rich-logging-r3 { fill: #d9d9d9 }
+.rich-logging-r4 { fill: #878787 }
+.rich-logging-r5 { fill: #fd971f }
+.rich-logging-r6 { fill: #58d1eb;font-weight: bold }
+.rich-logging-r7 { fill: #f4005f;font-weight: bold }
+.rich-logging-r8 { fill: #f4005f }
+.rich-logging-r9 { fill: #97043d;font-weight: bold }
+.rich-logging-r10 { fill: #58d1eb }
+.rich-logging-r11 { fill: #d9d9d9;font-weight: bold;text-decoration: underline; }
+.rich-logging-r12 { fill: #fd971f;font-weight: bold;text-decoration: underline; }
+.rich-logging-r13 { fill: #d9d9d9;font-weight: bold }
+.rich-logging-r14 { fill: #98e024 }
+    </style>
+
+    <defs>
+    <clipPath id="rich-logging-clip-terminal">
+      <rect x="0" y="0" width="1219.0" height="389.4" />
+    </clipPath>
+    <clipPath id="rich-logging-line-0">
+    <rect x="0" y="1.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-logging-line-1">
+    <rect x="0" y="25.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-logging-line-2">
+    <rect x="0" y="50.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-logging-line-3">
+    <rect x="0" y="74.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-logging-line-4">
+    <rect x="0" y="99.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-logging-line-5">
+    <rect x="0" y="123.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-logging-line-6">
+    <rect x="0" y="147.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-logging-line-7">
+    <rect x="0" y="172.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-logging-line-8">
+    <rect x="0" y="196.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-logging-line-9">
+    <rect x="0" y="221.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-logging-line-10">
+    <rect x="0" y="245.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-logging-line-11">
+    <rect x="0" y="269.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-logging-line-12">
+    <rect x="0" y="294.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-logging-line-13">
+    <rect x="0" y="318.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-logging-line-14">
+    <rect x="0" y="343.1" width="1220" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#0c0c0c" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1236" height="438.4" rx="8"/><text class="rich-logging-title" fill="#d9d9d9" text-anchor="middle" x="618" y="27">RichHandler&#160;|&#160;logging</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#rich-logging-clip-terminal)">
+    
+    <g class="rich-logging-matrix">
+    <text class="rich-logging-r1" x="0" y="20" textLength="231.8" clip-path="url(#rich-logging-line-0)">[01/01/26&#160;12:00:00]</text><text class="rich-logging-r2" x="244" y="20" textLength="97.6" clip-path="url(#rich-logging-line-0)">INFO&#160;&#160;&#160;&#160;</text><text class="rich-logging-r3" x="353.8" y="20" textLength="634.4" clip-path="url(#rich-logging-line-0)">Importação&#160;iniciada&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-logging-r4" x="1000.4" y="20" textLength="183" clip-path="url(#rich-logging-line-0)">logging_rich.py</text><text class="rich-logging-r4" x="1183.4" y="20" textLength="12.2" clip-path="url(#rich-logging-line-0)">:</text><text class="rich-logging-r4" x="1195.6" y="20" textLength="24.4" clip-path="url(#rich-logging-line-0)">22</text><text class="rich-logging-r3" x="1220" y="20" textLength="12.2" clip-path="url(#rich-logging-line-0)">
+</text><text class="rich-logging-r5" x="244" y="44.4" textLength="97.6" clip-path="url(#rich-logging-line-1)">WARNING&#160;</text><text class="rich-logging-r3" x="353.8" y="44.4" textLength="134.2" clip-path="url(#rich-logging-line-1)">Registro&#160;A-</text><text class="rich-logging-r6" x="488" y="44.4" textLength="24.4" clip-path="url(#rich-logging-line-1)">17</text><text class="rich-logging-r3" x="512.4" y="44.4" textLength="475.8" clip-path="url(#rich-logging-line-1)">&#160;precisa&#160;de&#160;revisão&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-logging-r4" x="1000.4" y="44.4" textLength="183" clip-path="url(#rich-logging-line-1)">logging_rich.py</text><text class="rich-logging-r4" x="1183.4" y="44.4" textLength="12.2" clip-path="url(#rich-logging-line-1)">:</text><text class="rich-logging-r4" x="1195.6" y="44.4" textLength="24.4" clip-path="url(#rich-logging-line-1)">23</text><text class="rich-logging-r3" x="1220" y="44.4" textLength="12.2" clip-path="url(#rich-logging-line-1)">
+</text><text class="rich-logging-r7" x="244" y="68.8" textLength="97.6" clip-path="url(#rich-logging-line-2)">ERROR&#160;&#160;&#160;</text><text class="rich-logging-r3" x="353.8" y="68.8" textLength="634.4" clip-path="url(#rich-logging-line-2)">Não&#160;foi&#160;possível&#160;converter&#160;o&#160;valor&#160;fictício&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-logging-r4" x="1000.4" y="68.8" textLength="183" clip-path="url(#rich-logging-line-2)">logging_rich.py</text><text class="rich-logging-r4" x="1183.4" y="68.8" textLength="12.2" clip-path="url(#rich-logging-line-2)">:</text><text class="rich-logging-r4" x="1195.6" y="68.8" textLength="24.4" clip-path="url(#rich-logging-line-2)">28</text><text class="rich-logging-r3" x="1220" y="68.8" textLength="12.2" clip-path="url(#rich-logging-line-2)">
+</text><text class="rich-logging-r8" x="353.8" y="93.2" textLength="24.4" clip-path="url(#rich-logging-line-3)">╭─</text><text class="rich-logging-r8" x="378.2" y="93.2" textLength="73.2" clip-path="url(#rich-logging-line-3)">──────</text><text class="rich-logging-r7" x="463.6" y="93.2" textLength="122" clip-path="url(#rich-logging-line-3)">Traceback&#160;</text><text class="rich-logging-r9" x="585.6" y="93.2" textLength="280.6" clip-path="url(#rich-logging-line-3)">(most&#160;recent&#160;call&#160;last)</text><text class="rich-logging-r8" x="878.4" y="93.2" textLength="85.4" clip-path="url(#rich-logging-line-3)">───────</text><text class="rich-logging-r8" x="963.8" y="93.2" textLength="24.4" clip-path="url(#rich-logging-line-3)">─╮</text><text class="rich-logging-r3" x="1220" y="93.2" textLength="12.2" clip-path="url(#rich-logging-line-3)">
+</text><text class="rich-logging-r8" x="353.8" y="117.6" textLength="12.2" clip-path="url(#rich-logging-line-4)">│</text><text class="rich-logging-r3" x="378.2" y="117.6" textLength="183" clip-path="url(#rich-logging-line-4)">logging_rich.py</text><text class="rich-logging-r3" x="561.2" y="117.6" textLength="12.2" clip-path="url(#rich-logging-line-4)">:</text><text class="rich-logging-r3" x="573.4" y="117.6" textLength="24.4" clip-path="url(#rich-logging-line-4)">26</text><text class="rich-logging-r3" x="597.8" y="117.6" textLength="48.8" clip-path="url(#rich-logging-line-4)">&#160;in&#160;</text><text class="rich-logging-r3" x="646.6" y="117.6" textLength="97.6" clip-path="url(#rich-logging-line-4)">&lt;module&gt;</text><text class="rich-logging-r8" x="976" y="117.6" textLength="12.2" clip-path="url(#rich-logging-line-4)">│</text><text class="rich-logging-r3" x="1220" y="117.6" textLength="12.2" clip-path="url(#rich-logging-line-4)">
+</text><text class="rich-logging-r8" x="353.8" y="142" textLength="12.2" clip-path="url(#rich-logging-line-5)">│</text><text class="rich-logging-r8" x="976" y="142" textLength="12.2" clip-path="url(#rich-logging-line-5)">│</text><text class="rich-logging-r3" x="1220" y="142" textLength="12.2" clip-path="url(#rich-logging-line-5)">
+</text><text class="rich-logging-r8" x="353.8" y="166.4" textLength="12.2" clip-path="url(#rich-logging-line-6)">│</text><text class="rich-logging-r4" x="402.6" y="166.4" textLength="36.6" clip-path="url(#rich-logging-line-6)">23&#160;</text><text class="rich-logging-r3" x="439.2" y="166.4" textLength="183" clip-path="url(#rich-logging-line-6)">logger.warning(</text><text class="rich-logging-r5" x="622.2" y="166.4" textLength="12.2" clip-path="url(#rich-logging-line-6)">&quot;</text><text class="rich-logging-r5" x="634.4" y="166.4" textLength="109.8" clip-path="url(#rich-logging-line-6)">Registro&#160;</text><text class="rich-logging-r5" x="744.2" y="166.4" textLength="24.4" clip-path="url(#rich-logging-line-6)">%s</text><text class="rich-logging-r5" x="768.6" y="166.4" textLength="195.2" clip-path="url(#rich-logging-line-6)">&#160;precisa&#160;de&#160;revi</text><text class="rich-logging-r8" x="976" y="166.4" textLength="12.2" clip-path="url(#rich-logging-line-6)">│</text><text class="rich-logging-r3" x="1220" y="166.4" textLength="12.2" clip-path="url(#rich-logging-line-6)">
+</text><text class="rich-logging-r8" x="353.8" y="190.8" textLength="12.2" clip-path="url(#rich-logging-line-7)">│</text><text class="rich-logging-r4" x="402.6" y="190.8" textLength="36.6" clip-path="url(#rich-logging-line-7)">24&#160;</text><text class="rich-logging-r8" x="976" y="190.8" textLength="12.2" clip-path="url(#rich-logging-line-7)">│</text><text class="rich-logging-r3" x="1220" y="190.8" textLength="12.2" clip-path="url(#rich-logging-line-7)">
+</text><text class="rich-logging-r8" x="353.8" y="215.2" textLength="12.2" clip-path="url(#rich-logging-line-8)">│</text><text class="rich-logging-r4" x="402.6" y="215.2" textLength="36.6" clip-path="url(#rich-logging-line-8)">25&#160;</text><text class="rich-logging-r2" x="439.2" y="215.2" textLength="36.6" clip-path="url(#rich-logging-line-8)">try</text><text class="rich-logging-r3" x="475.8" y="215.2" textLength="488" clip-path="url(#rich-logging-line-8)">:&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-logging-r8" x="976" y="215.2" textLength="12.2" clip-path="url(#rich-logging-line-8)">│</text><text class="rich-logging-r3" x="1220" y="215.2" textLength="12.2" clip-path="url(#rich-logging-line-8)">
+</text><text class="rich-logging-r8" x="353.8" y="239.6" textLength="12.2" clip-path="url(#rich-logging-line-9)">│</text><text class="rich-logging-r8" x="378.2" y="239.6" textLength="24.4" clip-path="url(#rich-logging-line-9)">❱&#160;</text><text class="rich-logging-r3" x="402.6" y="239.6" textLength="36.6" clip-path="url(#rich-logging-line-9)">26&#160;</text><text class="rich-logging-r4" x="439.2" y="239.6" textLength="48.8" clip-path="url(#rich-logging-line-9)">│&#160;&#160;&#160;</text><text class="rich-logging-r10" x="488" y="239.6" textLength="36.6" clip-path="url(#rich-logging-line-9)">int</text><text class="rich-logging-r3" x="524.6" y="239.6" textLength="12.2" clip-path="url(#rich-logging-line-9)">(</text><text class="rich-logging-r5" x="536.8" y="239.6" textLength="12.2" clip-path="url(#rich-logging-line-9)">&quot;</text><text class="rich-logging-r5" x="549" y="239.6" textLength="170.8" clip-path="url(#rich-logging-line-9)">valor&#160;inválido</text><text class="rich-logging-r5" x="719.8" y="239.6" textLength="12.2" clip-path="url(#rich-logging-line-9)">&quot;</text><text class="rich-logging-r3" x="732" y="239.6" textLength="231.8" clip-path="url(#rich-logging-line-9)">)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-logging-r8" x="976" y="239.6" textLength="12.2" clip-path="url(#rich-logging-line-9)">│</text><text class="rich-logging-r3" x="1220" y="239.6" textLength="12.2" clip-path="url(#rich-logging-line-9)">
+</text><text class="rich-logging-r8" x="353.8" y="264" textLength="12.2" clip-path="url(#rich-logging-line-10)">│</text><text class="rich-logging-r4" x="402.6" y="264" textLength="36.6" clip-path="url(#rich-logging-line-10)">27&#160;</text><text class="rich-logging-r2" x="439.2" y="264" textLength="73.2" clip-path="url(#rich-logging-line-10)">except</text><text class="rich-logging-r10" x="524.6" y="264" textLength="122" clip-path="url(#rich-logging-line-10)">ValueError</text><text class="rich-logging-r3" x="646.6" y="264" textLength="317.2" clip-path="url(#rich-logging-line-10)">:&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="rich-logging-r8" x="976" y="264" textLength="12.2" clip-path="url(#rich-logging-line-10)">│</text><text class="rich-logging-r3" x="1220" y="264" textLength="12.2" clip-path="url(#rich-logging-line-10)">
+</text><text class="rich-logging-r8" x="353.8" y="288.4" textLength="12.2" clip-path="url(#rich-logging-line-11)">│</text><text class="rich-logging-r4" x="402.6" y="288.4" textLength="36.6" clip-path="url(#rich-logging-line-11)">28&#160;</text><text class="rich-logging-r4" x="439.2" y="288.4" textLength="48.8" clip-path="url(#rich-logging-line-11)">│&#160;&#160;&#160;</text><text class="rich-logging-r11" x="488" y="288.4" textLength="207.4" clip-path="url(#rich-logging-line-11)">logger.exception(</text><text class="rich-logging-r12" x="695.4" y="288.4" textLength="12.2" clip-path="url(#rich-logging-line-11)">&quot;</text><text class="rich-logging-r12" x="707.6" y="288.4" textLength="256.2" clip-path="url(#rich-logging-line-11)">Não&#160;foi&#160;possível&#160;conv</text><text class="rich-logging-r8" x="976" y="288.4" textLength="12.2" clip-path="url(#rich-logging-line-11)">│</text><text class="rich-logging-r3" x="1220" y="288.4" textLength="12.2" clip-path="url(#rich-logging-line-11)">
+</text><text class="rich-logging-r8" x="353.8" y="312.8" textLength="12.2" clip-path="url(#rich-logging-line-12)">│</text><text class="rich-logging-r4" x="402.6" y="312.8" textLength="36.6" clip-path="url(#rich-logging-line-12)">29&#160;</text><text class="rich-logging-r8" x="976" y="312.8" textLength="12.2" clip-path="url(#rich-logging-line-12)">│</text><text class="rich-logging-r3" x="1220" y="312.8" textLength="12.2" clip-path="url(#rich-logging-line-12)">
+</text><text class="rich-logging-r8" x="353.8" y="337.2" textLength="634.4" clip-path="url(#rich-logging-line-13)">╰──────────────────────────────────────────────────╯</text><text class="rich-logging-r3" x="1220" y="337.2" textLength="12.2" clip-path="url(#rich-logging-line-13)">
+</text><text class="rich-logging-r7" x="353.8" y="361.6" textLength="146.4" clip-path="url(#rich-logging-line-14)">ValueError:&#160;</text><text class="rich-logging-r3" x="500.2" y="361.6" textLength="244" clip-path="url(#rich-logging-line-14)">invalid&#160;literal&#160;for&#160;</text><text class="rich-logging-r7" x="744.2" y="361.6" textLength="36.6" clip-path="url(#rich-logging-line-14)">int</text><text class="rich-logging-r13" x="780.8" y="361.6" textLength="12.2" clip-path="url(#rich-logging-line-14)">(</text><text class="rich-logging-r13" x="793" y="361.6" textLength="12.2" clip-path="url(#rich-logging-line-14)">)</text><text class="rich-logging-r3" x="805.2" y="361.6" textLength="134.2" clip-path="url(#rich-logging-line-14)">&#160;with&#160;base&#160;</text><text class="rich-logging-r6" x="939.4" y="361.6" textLength="24.4" clip-path="url(#rich-logging-line-14)">10</text><text class="rich-logging-r3" x="963.8" y="361.6" textLength="24.4" clip-path="url(#rich-logging-line-14)">:&#160;</text><text class="rich-logging-r3" x="1220" y="361.6" textLength="12.2" clip-path="url(#rich-logging-line-14)">
+</text><text class="rich-logging-r14" x="353.8" y="386" textLength="195.2" clip-path="url(#rich-logging-line-15)">&#x27;valor&#160;inválido&#x27;</text><text class="rich-logging-r3" x="1220" y="386" textLength="12.2" clip-path="url(#rich-logging-line-15)">
+</text>
+    </g>
+    </g>
+</svg>

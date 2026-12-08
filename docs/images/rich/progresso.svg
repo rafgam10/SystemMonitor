@@ -1,0 +1,48 @@
+<svg class="rich-terminal" viewBox="0 0 1238 74.4" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+
+
+
+    .rich-progresso-matrix {
+        font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .rich-progresso-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .rich-progresso-r1 { fill: #d9d9d9 }
+.rich-progresso-r2 { fill: #f92672 }
+.rich-progresso-r3 { fill: #3a3a3a }
+.rich-progresso-r4 { fill: #f4005f }
+    </style>
+
+    <defs>
+    <clipPath id="rich-progresso-clip-terminal">
+      <rect x="0" y="0" width="1219.0" height="23.4" />
+    </clipPath>
+    
+    </defs>
+
+    <rect fill="#0c0c0c" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1236" height="72.4" rx="8"/><text class="rich-progresso-title" fill="#d9d9d9" text-anchor="middle" x="618" y="27">Progress&#160;|&#160;estado&#160;intermediário</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#rich-progresso-clip-terminal)">
+    
+    <g class="rich-progresso-matrix">
+    <text class="rich-progresso-r1" x="0" y="20" textLength="268.4" clip-path="url(#rich-progresso-line-0)">Convertendo&#160;documentos</text><text class="rich-progresso-r2" x="280.6" y="20" textLength="292.8" clip-path="url(#rich-progresso-line-0)">━━━━━━━━━━━━━━━━━━━━━━━━</text><text class="rich-progresso-r3" x="573.4" y="20" textLength="12.2" clip-path="url(#rich-progresso-line-0)">╺</text><text class="rich-progresso-r3" x="585.6" y="20" textLength="183" clip-path="url(#rich-progresso-line-0)">━━━━━━━━━━━━━━━</text><text class="rich-progresso-r4" x="780.8" y="20" textLength="48.8" clip-path="url(#rich-progresso-line-0)">&#160;60%</text><text class="rich-progresso-r1" x="1220" y="20" textLength="12.2" clip-path="url(#rich-progresso-line-0)">
+</text>
+    </g>
+    </g>
+</svg>

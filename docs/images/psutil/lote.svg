@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 164" role="img" aria-labelledby="psutil-lote-title psutil-lote-desc">
+  <title id="psutil-lote-title">psutil | filho próprio e lote fictício</title>
+  <desc id="psutil-lote-desc">Saída de um exemplo de psutil. Consulte o código para distinguir dados simulados e consultas reais. Captura estática.</desc>
+  <style>
+    .terminal-text {
+      font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+      font-size: 16px;
+      fill: #e5e7eb;
+    }
+    .terminal-title { font-family: sans-serif; font-size: 16px; fill: #e5e7eb; font-weight: bold; }
+  </style>
+  <rect x="1" y="1" width="698" height="162" rx="10" fill="#0c0c0c" stroke="#4b5563"/>
+  <circle cx="26" cy="25" r="6" fill="#ff5f57"/>
+  <circle cx="46" cy="25" r="6" fill="#febc2e"/>
+  <circle cx="66" cy="25" r="6" fill="#28c840"/>
+  <text class="terminal-title" x="350" y="31" text-anchor="middle">psutil | filho próprio e lote fictício</text>
+  <g class="terminal-text">
+    <text x="22" y="76" xml:space="preserve">RSS do filho consultado em bytes: True</text>
+    <text x="22" y="100" xml:space="preserve">Lote fictício concluído: 3 registros</text>
+    <text x="22" y="124" xml:space="preserve">Código de saída: 0</text>
+    <text x="22" y="148" xml:space="preserve">stderr vazio: True</text>
+  </g>
+</svg>

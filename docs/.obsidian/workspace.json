@@ -1,0 +1,219 @@
+{
+  "main": {
+    "id": "4c48052a4452bc8d",
+    "type": "split",
+    "children": [
+      {
+        "id": "68a37aafe7d76ba3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b56be3c69a25c18a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "rich.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "rich"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "979da318cee473db",
+    "type": "split",
+    "children": [
+      {
+        "id": "bb023aaf186305f6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c39e76b3d114c0c6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "83089abb8cd4a731",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "6dcce8e85fd9bcdf",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e035b24c8eea34f9",
+    "type": "split",
+    "children": [
+      {
+        "id": "766e91671447f7d8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "669a513caa57eb1c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "rich.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos"
+            }
+          },
+          {
+            "id": "4f5189a582fc3cb8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "rich.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída"
+            }
+          },
+          {
+            "id": "ac78124349343abe",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "9e2de25ee7bcd4ef",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "4c2fc839d468ca95",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "rich.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "b56be3c69a25c18a",
+  "lastOpenFiles": [
+    "monitor.md",
+    "psutil.md",
+    "rich.md",
+    "file:/home/timoteo/Downloads/App EPI HD Info/app-epi/LEIA-ME.md",
+    "argparse.md",
+    "images/psutil/painel-rich.svg",
+    "images/psutil/exportacao.svg",
+    "images/psutil/lote.svg",
+    "images/psutil/renderizador.svg",
+    "images/psutil/erros.svg",
+    "images/psutil/listagem.svg",
+    "images/psutil/proprio-processo.svg",
+    "images/psutil/sensores.svg",
+    "images/psutil/taxas.svg",
+    "images/psutil/rede.svg",
+    "images/psutil",
+    "subprocess.md",
+    "stdlib.md",
+    "platform.md",
+    "os.md",
+    "csv.md",
+    "datetime.md",
+    "json.md",
+    "logging.md",
+    "Sem título.canvas"
+  ]
+}

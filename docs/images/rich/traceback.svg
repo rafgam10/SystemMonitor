@@ -1,0 +1,96 @@
+<svg class="rich-terminal" viewBox="0 0 1238 342.79999999999995" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+
+
+
+    .rich-traceback-matrix {
+        font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .rich-traceback-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .rich-traceback-r1 { fill: #f4005f }
+.rich-traceback-r2 { fill: #f4005f;font-weight: bold }
+.rich-traceback-r3 { fill: #97043d;font-weight: bold }
+.rich-traceback-r4 { fill: #d9d9d9 }
+.rich-traceback-r5 { fill: #878787 }
+.rich-traceback-r6 { fill: #9d65ff }
+.rich-traceback-r7 { fill: #58d1eb }
+.rich-traceback-r8 { fill: #d9d9d9;font-weight: bold;text-decoration: underline; }
+.rich-traceback-r9 { fill: #9d65ff;font-weight: bold;text-decoration: underline; }
+    </style>
+
+    <defs>
+    <clipPath id="rich-traceback-clip-terminal">
+      <rect x="0" y="0" width="1219.0" height="291.79999999999995" />
+    </clipPath>
+    <clipPath id="rich-traceback-line-0">
+    <rect x="0" y="1.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-traceback-line-1">
+    <rect x="0" y="25.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-traceback-line-2">
+    <rect x="0" y="50.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-traceback-line-3">
+    <rect x="0" y="74.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-traceback-line-4">
+    <rect x="0" y="99.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-traceback-line-5">
+    <rect x="0" y="123.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-traceback-line-6">
+    <rect x="0" y="147.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-traceback-line-7">
+    <rect x="0" y="172.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-traceback-line-8">
+    <rect x="0" y="196.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-traceback-line-9">
+    <rect x="0" y="221.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-traceback-line-10">
+    <rect x="0" y="245.5" width="1220" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#0c0c0c" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1236" height="340.8" rx="8"/><text class="rich-traceback-title" fill="#d9d9d9" text-anchor="middle" x="618" y="27">Traceback&#160;|&#160;exemplo&#160;de&#160;exceção</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#rich-traceback-clip-terminal)">
+    
+    <g class="rich-traceback-matrix">
+    <text class="rich-traceback-r1" x="0" y="20" textLength="24.4" clip-path="url(#rich-traceback-line-0)">╭─</text><text class="rich-traceback-r1" x="24.4" y="20" textLength="366" clip-path="url(#rich-traceback-line-0)">──────────────────────────────</text><text class="rich-traceback-r2" x="402.6" y="20" textLength="122" clip-path="url(#rich-traceback-line-0)">Traceback&#160;</text><text class="rich-traceback-r3" x="524.6" y="20" textLength="280.6" clip-path="url(#rich-traceback-line-0)">(most&#160;recent&#160;call&#160;last)</text><text class="rich-traceback-r1" x="817.4" y="20" textLength="378.2" clip-path="url(#rich-traceback-line-0)">───────────────────────────────</text><text class="rich-traceback-r1" x="1195.6" y="20" textLength="24.4" clip-path="url(#rich-traceback-line-0)">─╮</text><text class="rich-traceback-r4" x="1220" y="20" textLength="12.2" clip-path="url(#rich-traceback-line-0)">
+</text><text class="rich-traceback-r1" x="0" y="44.4" textLength="12.2" clip-path="url(#rich-traceback-line-1)">│</text><text class="rich-traceback-r4" x="24.4" y="44.4" textLength="207.4" clip-path="url(#rich-traceback-line-1)">traceback_rich.py</text><text class="rich-traceback-r4" x="231.8" y="44.4" textLength="12.2" clip-path="url(#rich-traceback-line-1)">:</text><text class="rich-traceback-r4" x="244" y="44.4" textLength="24.4" clip-path="url(#rich-traceback-line-1)">11</text><text class="rich-traceback-r4" x="268.4" y="44.4" textLength="48.8" clip-path="url(#rich-traceback-line-1)">&#160;in&#160;</text><text class="rich-traceback-r4" x="317.2" y="44.4" textLength="97.6" clip-path="url(#rich-traceback-line-1)">&lt;module&gt;</text><text class="rich-traceback-r1" x="1207.8" y="44.4" textLength="12.2" clip-path="url(#rich-traceback-line-1)">│</text><text class="rich-traceback-r4" x="1220" y="44.4" textLength="12.2" clip-path="url(#rich-traceback-line-1)">
+</text><text class="rich-traceback-r1" x="0" y="68.8" textLength="12.2" clip-path="url(#rich-traceback-line-2)">│</text><text class="rich-traceback-r1" x="1207.8" y="68.8" textLength="12.2" clip-path="url(#rich-traceback-line-2)">│</text><text class="rich-traceback-r4" x="1220" y="68.8" textLength="12.2" clip-path="url(#rich-traceback-line-2)">
+</text><text class="rich-traceback-r1" x="0" y="93.2" textLength="12.2" clip-path="url(#rich-traceback-line-3)">│</text><text class="rich-traceback-r5" x="48.8" y="93.2" textLength="36.6" clip-path="url(#rich-traceback-line-3)">&#160;8&#160;</text><text class="rich-traceback-r4" x="85.4" y="93.2" textLength="451.4" clip-path="url(#rich-traceback-line-3)">install(console=console,&#160;show_locals=</text><text class="rich-traceback-r6" x="536.8" y="93.2" textLength="61" clip-path="url(#rich-traceback-line-3)">False</text><text class="rich-traceback-r4" x="597.8" y="93.2" textLength="12.2" clip-path="url(#rich-traceback-line-3)">)</text><text class="rich-traceback-r1" x="1207.8" y="93.2" textLength="12.2" clip-path="url(#rich-traceback-line-3)">│</text><text class="rich-traceback-r4" x="1220" y="93.2" textLength="12.2" clip-path="url(#rich-traceback-line-3)">
+</text><text class="rich-traceback-r1" x="0" y="117.6" textLength="12.2" clip-path="url(#rich-traceback-line-4)">│</text><text class="rich-traceback-r5" x="48.8" y="117.6" textLength="36.6" clip-path="url(#rich-traceback-line-4)">&#160;9&#160;</text><text class="rich-traceback-r1" x="1207.8" y="117.6" textLength="12.2" clip-path="url(#rich-traceback-line-4)">│</text><text class="rich-traceback-r4" x="1220" y="117.6" textLength="12.2" clip-path="url(#rich-traceback-line-4)">
+</text><text class="rich-traceback-r1" x="0" y="142" textLength="12.2" clip-path="url(#rich-traceback-line-5)">│</text><text class="rich-traceback-r5" x="48.8" y="142" textLength="36.6" clip-path="url(#rich-traceback-line-5)">10&#160;</text><text class="rich-traceback-r6" x="85.4" y="142" textLength="36.6" clip-path="url(#rich-traceback-line-5)">try</text><text class="rich-traceback-r4" x="122" y="142" textLength="12.2" clip-path="url(#rich-traceback-line-5)">:</text><text class="rich-traceback-r1" x="1207.8" y="142" textLength="12.2" clip-path="url(#rich-traceback-line-5)">│</text><text class="rich-traceback-r4" x="1220" y="142" textLength="12.2" clip-path="url(#rich-traceback-line-5)">
+</text><text class="rich-traceback-r1" x="0" y="166.4" textLength="12.2" clip-path="url(#rich-traceback-line-6)">│</text><text class="rich-traceback-r1" x="24.4" y="166.4" textLength="24.4" clip-path="url(#rich-traceback-line-6)">❱&#160;</text><text class="rich-traceback-r4" x="48.8" y="166.4" textLength="36.6" clip-path="url(#rich-traceback-line-6)">11&#160;</text><text class="rich-traceback-r5" x="85.4" y="166.4" textLength="48.8" clip-path="url(#rich-traceback-line-6)">│&#160;&#160;&#160;</text><text class="rich-traceback-r4" x="134.2" y="166.4" textLength="146.4" clip-path="url(#rich-traceback-line-6)">resultado&#160;=&#160;</text><text class="rich-traceback-r6" x="280.6" y="166.4" textLength="24.4" clip-path="url(#rich-traceback-line-6)">10</text><text class="rich-traceback-r4" x="305" y="166.4" textLength="36.6" clip-path="url(#rich-traceback-line-6)">&#160;/&#160;</text><text class="rich-traceback-r6" x="341.6" y="166.4" textLength="12.2" clip-path="url(#rich-traceback-line-6)">0</text><text class="rich-traceback-r1" x="1207.8" y="166.4" textLength="12.2" clip-path="url(#rich-traceback-line-6)">│</text><text class="rich-traceback-r4" x="1220" y="166.4" textLength="12.2" clip-path="url(#rich-traceback-line-6)">
+</text><text class="rich-traceback-r1" x="0" y="190.8" textLength="12.2" clip-path="url(#rich-traceback-line-7)">│</text><text class="rich-traceback-r5" x="48.8" y="190.8" textLength="36.6" clip-path="url(#rich-traceback-line-7)">12&#160;</text><text class="rich-traceback-r6" x="85.4" y="190.8" textLength="73.2" clip-path="url(#rich-traceback-line-7)">except</text><text class="rich-traceback-r7" x="170.8" y="190.8" textLength="207.4" clip-path="url(#rich-traceback-line-7)">ZeroDivisionError</text><text class="rich-traceback-r4" x="378.2" y="190.8" textLength="12.2" clip-path="url(#rich-traceback-line-7)">:</text><text class="rich-traceback-r1" x="1207.8" y="190.8" textLength="12.2" clip-path="url(#rich-traceback-line-7)">│</text><text class="rich-traceback-r4" x="1220" y="190.8" textLength="12.2" clip-path="url(#rich-traceback-line-7)">
+</text><text class="rich-traceback-r1" x="0" y="215.2" textLength="12.2" clip-path="url(#rich-traceback-line-8)">│</text><text class="rich-traceback-r5" x="48.8" y="215.2" textLength="36.6" clip-path="url(#rich-traceback-line-8)">13&#160;</text><text class="rich-traceback-r5" x="85.4" y="215.2" textLength="48.8" clip-path="url(#rich-traceback-line-8)">│&#160;&#160;&#160;</text><text class="rich-traceback-r5" x="134.2" y="215.2" textLength="719.8" clip-path="url(#rich-traceback-line-8)">#&#160;Apresenta&#160;a&#160;exceção&#160;ativa&#160;sem&#160;encerrar&#160;esta&#160;demonstração.</text><text class="rich-traceback-r1" x="1207.8" y="215.2" textLength="12.2" clip-path="url(#rich-traceback-line-8)">│</text><text class="rich-traceback-r4" x="1220" y="215.2" textLength="12.2" clip-path="url(#rich-traceback-line-8)">
+</text><text class="rich-traceback-r1" x="0" y="239.6" textLength="12.2" clip-path="url(#rich-traceback-line-9)">│</text><text class="rich-traceback-r5" x="48.8" y="239.6" textLength="36.6" clip-path="url(#rich-traceback-line-9)">14&#160;</text><text class="rich-traceback-r5" x="85.4" y="239.6" textLength="48.8" clip-path="url(#rich-traceback-line-9)">│&#160;&#160;&#160;</text><text class="rich-traceback-r8" x="134.2" y="239.6" textLength="439.2" clip-path="url(#rich-traceback-line-9)">console.print_exception(show_locals=</text><text class="rich-traceback-r9" x="573.4" y="239.6" textLength="61" clip-path="url(#rich-traceback-line-9)">False</text><text class="rich-traceback-r8" x="634.4" y="239.6" textLength="12.2" clip-path="url(#rich-traceback-line-9)">)</text><text class="rich-traceback-r1" x="1207.8" y="239.6" textLength="12.2" clip-path="url(#rich-traceback-line-9)">│</text><text class="rich-traceback-r4" x="1220" y="239.6" textLength="12.2" clip-path="url(#rich-traceback-line-9)">
+</text><text class="rich-traceback-r1" x="0" y="264" textLength="1220" clip-path="url(#rich-traceback-line-10)">╰──────────────────────────────────────────────────────────────────────────────────────────────────╯</text><text class="rich-traceback-r4" x="1220" y="264" textLength="12.2" clip-path="url(#rich-traceback-line-10)">
+</text><text class="rich-traceback-r2" x="0" y="288.4" textLength="231.8" clip-path="url(#rich-traceback-line-11)">ZeroDivisionError:&#160;</text><text class="rich-traceback-r4" x="231.8" y="288.4" textLength="195.2" clip-path="url(#rich-traceback-line-11)">division&#160;by&#160;zero</text><text class="rich-traceback-r4" x="1220" y="288.4" textLength="12.2" clip-path="url(#rich-traceback-line-11)">
+</text>
+    </g>
+    </g>
+</svg>

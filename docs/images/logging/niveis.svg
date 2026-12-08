@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 140" role="img" aria-labelledby="logging-niveis-title logging-niveis-desc">
+  <title id="logging-niveis-title">logging | níveis e mensagens</title>
+  <desc id="logging-niveis-desc">Saída real de um exemplo fictício da biblioteca padrão do Python. Captura estática.</desc>
+  <style>
+    .terminal-text {
+      font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+      font-size: 16px;
+      fill: #e5e7eb;
+    }
+    .terminal-title { font-family: sans-serif; font-size: 16px; fill: #e5e7eb; font-weight: bold; }
+  </style>
+  <rect x="1" y="1" width="638" height="138" rx="10" fill="#0c0c0c" stroke="#4b5563"/>
+  <circle cx="26" cy="25" r="6" fill="#ff5f57"/>
+  <circle cx="46" cy="25" r="6" fill="#febc2e"/>
+  <circle cx="66" cy="25" r="6" fill="#28c840"/>
+  <text class="terminal-title" x="320" y="31" text-anchor="middle">logging | níveis e mensagens</text>
+  <g class="terminal-text">
+    <text x="22" y="76" xml:space="preserve">INFO | catalogo | Catálogo carregado: 12 livros</text>
+    <text x="22" y="100" xml:space="preserve">WARNING | catalogo | Livro L-02 sem capa</text>
+    <text x="22" y="124" xml:space="preserve">ERROR | catalogo | Não foi possível importar o registro L-09</text>
+  </g>
+</svg>

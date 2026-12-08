@@ -7,4 +7,5 @@ psutil==7.2.2
 Pygments==2.21.0
 rich==15.0.0
 SQLAlchemy==2.1.9
+types-psutil==7.2.2.20261206
 typing_extensions==4.16.0

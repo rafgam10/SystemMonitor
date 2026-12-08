@@ -1,0 +1,62 @@
+<svg class="rich-terminal" viewBox="0 0 1238 172.0" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+
+
+
+    .rich-perguntas-matrix {
+        font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .rich-perguntas-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .rich-perguntas-r1 { fill: #d9d9d9 }
+.rich-perguntas-r2 { fill: #58d1eb;font-weight: bold }
+.rich-perguntas-r3 { fill: #f4005f;font-weight: bold }
+    </style>
+
+    <defs>
+    <clipPath id="rich-perguntas-clip-terminal">
+      <rect x="0" y="0" width="1219.0" height="121.0" />
+    </clipPath>
+    <clipPath id="rich-perguntas-line-0">
+    <rect x="0" y="1.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-perguntas-line-1">
+    <rect x="0" y="25.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-perguntas-line-2">
+    <rect x="0" y="50.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="rich-perguntas-line-3">
+    <rect x="0" y="74.7" width="1220" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#0c0c0c" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1236" height="170" rx="8"/><text class="rich-perguntas-title" fill="#d9d9d9" text-anchor="middle" x="618" y="27">Prompt&#160;|&#160;respostas&#160;fictícias</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#rich-perguntas-clip-terminal)">
+    
+    <g class="rich-perguntas-matrix">
+    <text class="rich-perguntas-r1" x="0" y="20" textLength="195.2" clip-path="url(#rich-perguntas-line-0)">Nome&#160;do&#160;projeto&#160;</text><text class="rich-perguntas-r2" x="195.2" y="20" textLength="97.6" clip-path="url(#rich-perguntas-line-0)">(Portal)</text><text class="rich-perguntas-r1" x="292.8" y="20" textLength="24.4" clip-path="url(#rich-perguntas-line-0)">:&#160;</text><text class="rich-perguntas-r1" x="317.2" y="20" textLength="73.2" clip-path="url(#rich-perguntas-line-0)">Portal</text><text class="rich-perguntas-r1" x="1220" y="20" textLength="12.2" clip-path="url(#rich-perguntas-line-0)">
+</text><text class="rich-perguntas-r1" x="0" y="44.4" textLength="109.8" clip-path="url(#rich-perguntas-line-1)">Ambiente&#160;</text><text class="rich-perguntas-r3" x="109.8" y="44.4" textLength="231.8" clip-path="url(#rich-perguntas-line-1)">[local/homologacao]</text><text class="rich-perguntas-r2" x="353.8" y="44.4" textLength="85.4" clip-path="url(#rich-perguntas-line-1)">(local)</text><text class="rich-perguntas-r1" x="439.2" y="44.4" textLength="24.4" clip-path="url(#rich-perguntas-line-1)">:&#160;</text><text class="rich-perguntas-r1" x="463.6" y="44.4" textLength="61" clip-path="url(#rich-perguntas-line-1)">local</text><text class="rich-perguntas-r1" x="1220" y="44.4" textLength="12.2" clip-path="url(#rich-perguntas-line-1)">
+</text><text class="rich-perguntas-r1" x="0" y="68.8" textLength="280.6" clip-path="url(#rich-perguntas-line-2)">Quantidade&#160;de&#160;exemplos&#160;</text><text class="rich-perguntas-r2" x="280.6" y="68.8" textLength="36.6" clip-path="url(#rich-perguntas-line-2)">(3)</text><text class="rich-perguntas-r1" x="317.2" y="68.8" textLength="24.4" clip-path="url(#rich-perguntas-line-2)">:&#160;</text><text class="rich-perguntas-r1" x="341.6" y="68.8" textLength="12.2" clip-path="url(#rich-perguntas-line-2)">3</text><text class="rich-perguntas-r1" x="1220" y="68.8" textLength="12.2" clip-path="url(#rich-perguntas-line-2)">
+</text><text class="rich-perguntas-r1" x="0" y="93.2" textLength="134.2" clip-path="url(#rich-perguntas-line-3)">Continuar?&#160;</text><text class="rich-perguntas-r3" x="134.2" y="93.2" textLength="61" clip-path="url(#rich-perguntas-line-3)">[y/n]</text><text class="rich-perguntas-r2" x="207.4" y="93.2" textLength="36.6" clip-path="url(#rich-perguntas-line-3)">(n)</text><text class="rich-perguntas-r1" x="244" y="93.2" textLength="24.4" clip-path="url(#rich-perguntas-line-3)">:&#160;</text><text class="rich-perguntas-r1" x="268.4" y="93.2" textLength="12.2" clip-path="url(#rich-perguntas-line-3)">y</text><text class="rich-perguntas-r1" x="1220" y="93.2" textLength="12.2" clip-path="url(#rich-perguntas-line-3)">
+</text><text class="rich-perguntas-r1" x="0" y="117.6" textLength="512.4" clip-path="url(#rich-perguntas-line-4)">Portal:&#160;local,&#160;3&#160;exemplos,&#160;confirmado=True</text><text class="rich-perguntas-r1" x="1220" y="117.6" textLength="12.2" clip-path="url(#rich-perguntas-line-4)">
+</text>
+    </g>
+    </g>
+</svg>

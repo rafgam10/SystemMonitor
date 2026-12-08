@@ -2,8 +2,8 @@
 
 Obrigado pelo interesse em contribuir com o SystemMonitor!
 
-O projeto está na preparação inicial do repositório. Ainda não há aplicação executável, dependências
-declaradas ou suíte de testes. Contribuições de documentação, configuração e planejamento são bem-vindas.
+O projeto está em desenvolvimento inicial, com monitoramento, alertas, histórico, relatórios e testes.
+Contribuições de documentação, configuração e código são bem-vindas.
 
 ## Antes de começar
 
@@ -43,8 +43,8 @@ Identifique claramente quando estiver descrevendo uma funcionalidade ainda não 
 6. Crie um commit com uma mensagem clara e envie a branch ao seu fork ou ao repositório, conforme suas permissões.
 7. Abra um pull request para `main` e preencha o modelo disponibilizado.
 
-Nenhum ambiente virtual ou instalação de dependências é necessário para contribuir com a documentação
-e as configurações atuais.
+Alterações exclusivamente na documentação não exigem ambiente virtual ou dependências Python.
+Para executar os testes de persistência, utilize um ambiente com as dependências de `requirements.txt`.
 
 ## Padrões
 
@@ -69,8 +69,15 @@ A CI verifica:
 Esses checks executam no GitHub e não exigem instalar validadores localmente.
 Eles devem passar antes da integração do pull request.
 
-Não há testes da aplicação neste estágio. Quando a implementação for adicionada, o pull request correspondente
-deverá definir os requisitos, documentar a execução e incluir validações adequadas ao código.
+Se alterar a persistência ou as migrações, execute também:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+Esses testes usam bancos temporários e ainda não são executados pela CI.
+Consulte o [guia do banco](docs/database.md) antes de modificar os modelos.
+Novas funcionalidades devem documentar seus requisitos e incluir validações adequadas ao código.
 
 ## Dados sensíveis e convivência
 

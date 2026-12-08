@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 332" role="img" aria-labelledby="argparse-ajuda-title argparse-ajuda-desc">
+  <title id="argparse-ajuda-title">argparse | ajuda automática</title>
+  <desc id="argparse-ajuda-desc">Saída real de um exemplo fictício da biblioteca padrão do Python. Captura estática.</desc>
+  <style>
+    .terminal-text {
+      font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+      font-size: 16px;
+      fill: #e5e7eb;
+    }
+    .terminal-title { font-family: sans-serif; font-size: 16px; fill: #e5e7eb; font-weight: bold; }
+  </style>
+  <rect x="1" y="1" width="638" height="330" rx="10" fill="#0c0c0c" stroke="#4b5563"/>
+  <circle cx="26" cy="25" r="6" fill="#ff5f57"/>
+  <circle cx="46" cy="25" r="6" fill="#febc2e"/>
+  <circle cx="66" cy="25" r="6" fill="#28c840"/>
+  <text class="terminal-title" x="320" y="31" text-anchor="middle">argparse | ajuda automática</text>
+  <g class="terminal-text">
+    <text x="22" y="76" xml:space="preserve">usage: saudacao [-h] [--vezes {1,2,3}] [--maiusculas] nome</text>
+    <text x="22" y="100" xml:space="preserve"></text>
+    <text x="22" y="124" xml:space="preserve">Cria uma saudação fictícia.</text>
+    <text x="22" y="148" xml:space="preserve"></text>
+    <text x="22" y="172" xml:space="preserve">positional arguments:</text>
+    <text x="22" y="196" xml:space="preserve">  nome             nome usado na saudação</text>
+    <text x="22" y="220" xml:space="preserve"></text>
+    <text x="22" y="244" xml:space="preserve">options:</text>
+    <text x="22" y="268" xml:space="preserve">  -h, --help       show this help message and exit</text>
+    <text x="22" y="292" xml:space="preserve">  --vezes {1,2,3}  repetições: de 1 a 3</text>
+    <text x="22" y="316" xml:space="preserve">  --maiusculas     converte a mensagem para maiúsculas</text>
+  </g>
+</svg>

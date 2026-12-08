@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 164" role="img" aria-labelledby="psutil-proprio-processo-title psutil-proprio-processo-desc">
+  <title id="psutil-proprio-processo-title">psutil | consulta ao próprio programa</title>
+  <desc id="psutil-proprio-processo-desc">Saída de um exemplo de psutil. Consulte o código para distinguir dados simulados e consultas reais. Captura estática.</desc>
+  <style>
+    .terminal-text {
+      font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+      font-size: 16px;
+      fill: #e5e7eb;
+    }
+    .terminal-title { font-family: sans-serif; font-size: 16px; fill: #e5e7eb; font-weight: bold; }
+  </style>
+  <rect x="1" y="1" width="698" height="162" rx="10" fill="#0c0c0c" stroke="#4b5563"/>
+  <circle cx="26" cy="25" r="6" fill="#ff5f57"/>
+  <circle cx="46" cy="25" r="6" fill="#febc2e"/>
+  <circle cx="66" cy="25" r="6" fill="#28c840"/>
+  <text class="terminal-title" x="350" y="31" text-anchor="middle">psutil | consulta ao próprio programa</text>
+  <g class="terminal-text">
+    <text x="22" y="76" xml:space="preserve">Consulta real: somente o próprio programa</text>
+    <text x="22" y="100" xml:space="preserve">RSS retornado em bytes: True</text>
+    <text x="22" y="124" xml:space="preserve">Pelo menos uma thread consultada: True</text>
+    <text x="22" y="148" xml:space="preserve">PID, nome, caminhos e argumentos não foram exibidos.</text>
+  </g>
+</svg>

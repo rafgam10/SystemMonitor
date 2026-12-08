@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 188" role="img" aria-labelledby="time-intervalos-title time-intervalos-desc">
+  <title id="time-intervalos-title">time | prazos simulados</title>
+  <desc id="time-intervalos-desc">Saída real de um exemplo fictício da biblioteca padrão do Python. Captura estática.</desc>
+  <style>
+    .terminal-text {
+      font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+      font-size: 16px;
+      fill: #e5e7eb;
+    }
+    .terminal-title { font-family: sans-serif; font-size: 16px; fill: #e5e7eb; font-weight: bold; }
+  </style>
+  <rect x="1" y="1" width="638" height="186" rx="10" fill="#0c0c0c" stroke="#4b5563"/>
+  <circle cx="26" cy="25" r="6" fill="#ff5f57"/>
+  <circle cx="46" cy="25" r="6" fill="#febc2e"/>
+  <circle cx="66" cy="25" r="6" fill="#28c840"/>
+  <text class="terminal-title" x="320" y="31" text-anchor="middle">time | prazos simulados</text>
+  <g class="terminal-text">
+    <text x="22" y="76" xml:space="preserve">Execuções com relógio simulado:</text>
+    <text x="22" y="100" xml:space="preserve">- etapa 1: início em 0.0 s</text>
+    <text x="22" y="124" xml:space="preserve">- etapa 2: início em 0.5 s</text>
+    <text x="22" y="148" xml:space="preserve">- etapa 3: início em 1.0 s</text>
+    <text x="22" y="172" xml:space="preserve">- etapa 4: início em 1.5 s</text>
+  </g>
+</svg>
